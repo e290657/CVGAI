@@ -1,0 +1,12 @@
+serial=127.0.0.1:16448
+talkback_bound=yes
+steps=6
+speak_attempts=9
+note=自动代理；非真人听测。speak_attempts>0 表示 TalkBack 对焦点变化发起了播报。
+index | focused_text
+1 | 欢迎使用 Converge AI
+2 | 欢迎使用 Converge AI
+3 | 欢迎使用 Converge AI
+4 | 欢迎使用 Converge AI
+5 | 欢迎使用 Converge AI
+6 | 欢迎使用 Converge AI

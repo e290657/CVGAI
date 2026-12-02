@@ -1,11 +1,167 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Converge AI</string>
-    <string name="m0_title">Converge AI · M0 构建自检</string>
-    <string name="m0_summary">此页用于验证工具链可用，且每个控件都有无障碍名称。</string>
-    <string name="m0_start">开始设置</string>
-    <string name="m0_language">语言</string>
-    <string name="m0_about_a11y">无障碍属于核心架构，不是事后补丁。</string>
-    <string name="m0_clicked">已开始设置。这是测试数据，不是真实 AI 回答。</string>
-    <string name="m0_not_clicked">等待操作。</string>
+
+    <string name="common_back">返回</string>
+    <string name="common_mock_badge">测试数据</string>
+    <string name="common_loading">加载中</string>
+    <string name="common_empty">暂无内容</string>
+    <string name="common_error">出错了</string>
+    <string name="common_selected">已选中</string>
+
+    <string name="onboarding_title">欢迎使用 Converge AI</string>
+    <string name="onboarding_summary">一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。</string>
+    <string name="onboarding_lang_label">应用语言</string>
+    <string name="onboarding_lang_system">跟随系统</string>
+    <string name="onboarding_lang_zh">中文</string>
+    <string name="onboarding_lang_en">English</string>
+    <string name="onboarding_a11y_title">无障碍优先</string>
+    <string name="onboarding_a11y_body">每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。</string>
+    <string name="onboarding_start">开始使用</string>
+
+    <string name="workbench_title">工作台</string>
+    <string name="workbench_summary">新建任务、继续会话，或发起多模型讨论。</string>
+    <string name="workbench_new_task">新任务</string>
+    <string name="workbench_recent_title">最近会话</string>
+    <string name="workbench_open_sessions">打开会话列表</string>
+    <string name="workbench_open_debate">发起讨论</string>
+    <string name="workbench_open_reports">报告中心</string>
+    <string name="workbench_open_compare">比较中心</string>
+    <string name="workbench_open_providers">服务管理</string>
+    <string name="workbench_open_settings">设置</string>
+    <string name="workbench_status">%1$d 个会话，%2$d 个服务</string>
+
+    <string name="workspace_title">对话</string>
+    <string name="workspace_summary">以下消息均为测试数据，不是真实 AI 回答。</string>
+    <string name="workspace_input_hint">输入消息</string>
+    <string name="workspace_send">发送</string>
+    <string name="workspace_stop">停止</string>
+    <string name="workspace_model_label">当前模型</string>
+    <string name="workspace_model_value">示例模型甲</string>
+    <string name="workspace_announce_sent">已作为测试数据加入</string>
+    <string name="workspace_sessions_title">会话</string>
+    <string name="workspace_speaker_user">你</string>
+    <string name="workspace_speaker_ai">AI</string>
+
+    <string name="providers_title">服务管理</string>
+    <string name="providers_summary">密钥只留本机，默认不上传任何内容。</string>
+    <string name="providers_status_ready">可用</string>
+    <string name="providers_status_nokey">未配密钥</string>
+    <string name="providers_status_disabled">已停用</string>
+    <string name="providers_test">连接测试</string>
+    <string name="providers_test_fmt">测试 %1$s</string>
+    <string name="providers_testing">测试中</string>
+    <string name="providers_test_ok">连接成功，示例结果</string>
+    <string name="providers_test_fail">连接失败，请检查密钥</string>
+    <string name="providers_key_note">密钥存于账户总账，不写入源码。</string>
+
+    <string name="debate_setup_title">讨论设置</string>
+    <string name="debate_setup_summary">至少选两个模型，各自独立作答。</string>
+    <string name="debate_topic_label">讨论主题</string>
+    <string name="debate_topic_hint">例如：本地存储是否够用</string>
+    <string name="debate_participants_label">参与模型</string>
+    <string name="debate_rounds_label">轮次</string>
+    <string name="debate_rounds_value">%1$d 轮</string>
+    <string name="debate_rounds_inc">增加一轮</string>
+    <string name="debate_rounds_dec">减少一轮</string>
+    <string name="debate_start">开始讨论</string>
+    <string name="debate_hint_need_two">至少选择两个模型才能开始。</string>
+
+    <string name="debate_run_title">讨论过程</string>
+    <string name="debate_run_summary">示例讨论，按轮进行，每个模型保留自己的观点。</string>
+    <string name="debate_run_pause">暂停</string>
+    <string name="debate_run_resume">继续</string>
+    <string name="debate_run_report">生成报告</string>
+    <string name="debate_round_fmt">第 %1$d 轮</string>
+    <string name="debate_status_running">进行中</string>
+    <string name="debate_status_paused">已暂停</string>
+
+    <string name="report_title">报告</string>
+    <string name="report_summary">每个总指挥各出一份独立报告，由你比较，不替你下结论。</string>
+    <string name="report_export">导出</string>
+    <string name="report_exported">已按示例导出报告</string>
+    <string name="report_generating">生成中</string>
+    <string name="report_note">示例报告，仅用于版式与读屏检查。</string>
+
+    <string name="compare_title">比较中心</string>
+    <string name="compare_summary">共识、独有观点、矛盾、风险、未验证项。</string>
+    <string name="compare_consensus">共识</string>
+    <string name="compare_unique">独有观点</string>
+    <string name="compare_conflict">矛盾</string>
+    <string name="compare_risk">风险</string>
+    <string name="compare_unverified">未验证</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_summary">语言、主题、字号、无障碍与数据。</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_lang_system">跟随系统</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_font">字号</string>
+    <string name="settings_font_normal">标准</string>
+    <string name="settings_font_large">大</string>
+    <string name="settings_font_huge">最大</string>
+    <string name="settings_a11y_title">无障碍</string>
+    <string name="settings_a11y_body">标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。</string>
+    <string name="settings_data_title">数据</string>
+    <string name="settings_data_clear">清空测试数据</string>
+    <string name="settings_data_cleared">测试数据已清空</string>
+    <string name="settings_privacy_title">隐私</string>
+    <string name="settings_privacy_body">不强制账号，默认无遥测，默认不上传；密钥只留本机。</string>
+    <string name="settings_about_title">关于</string>
+    <string name="settings_about_body">Converge AI，开源多模型协作平台。</string>
+    <string name="settings_version_value">版本 0.2.0-m1</string>
+
+    <string name="mock_session_1_title">评审：离线优先</string>
+    <string name="mock_session_1_time">今天 10:20</string>
+    <string name="mock_session_2_title">对比三个模型的回答</string>
+    <string name="mock_session_2_time">昨天 21:05</string>
+    <string name="mock_session_3_title">读屏焦点顺序讨论</string>
+    <string name="mock_session_3_time">11月30日</string>
+
+    <string name="mock_provider_1_name">DeepSeek 兼容接口</string>
+    <string name="mock_provider_1_model">deepseek-chat</string>
+    <string name="mock_provider_2_name">OpenAI 兼容接口</string>
+    <string name="mock_provider_2_model">gpt-4.1-mini</string>
+    <string name="mock_provider_3_name">本地 Ollama</string>
+    <string name="mock_provider_3_model">bonsai25:27b</string>
+
+    <string name="mock_message_user_1">这个应用能完全离线用吗</string>
+    <string name="mock_message_ai_1">示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。</string>
+    <string name="mock_message_user_2">那密钥就留在设备上。</string>
+    <string name="mock_message_ai_2">示例回答：密钥存于本机加密库，不发送到其它地方。</string>
+    <string name="mock_message_user_echo">你说了：%1$s</string>
+    <string name="mock_message_ai_reply">示例回复：这是测试数据，不是真实模型回答。</string>
+
+    <string name="mock_turn_1_speaker">模型甲</string>
+    <string name="mock_turn_1_text">示例观点：本地优先，网络可选，不强制账号。</string>
+    <string name="mock_turn_2_speaker">模型乙</string>
+    <string name="mock_turn_2_text">示例观点：本地优先可行，但同步要有明确开关。</string>
+    <string name="mock_turn_3_speaker">模型甲</string>
+    <string name="mock_turn_3_text">示例回应：同意，同步默认关闭，用户开启才用。</string>
+    <string name="mock_turn_4_speaker">模型乙</string>
+    <string name="mock_turn_4_text">示例回应：那分歧只在密钥如何备份。</string>
+
+    <string name="mock_report_a_chief">总指挥甲</string>
+    <string name="mock_report_b_chief">总指挥乙</string>
+    <string name="mock_report_conclusion">结论</string>
+    <string name="mock_report_risk">风险</string>
+    <string name="mock_report_a_conclusion">示例：先做本地存储，同步后置并加开关。</string>
+    <string name="mock_report_a_risk">示例：用户可能把测试数据当成真实回答。</string>
+    <string name="mock_report_b_conclusion">示例：只保留一层存储，Provider 保持可替换。</string>
+    <string name="mock_report_b_risk">示例：设置项过多会拖慢读屏用户。</string>
+
+    <string name="mock_cmp_consensus_1">示例：不强制注册账号。</string>
+    <string name="mock_cmp_consensus_2">示例：默认本地存储。</string>
+    <string name="mock_cmp_consensus_3">示例：无障碍属核心功能。</string>
+    <string name="mock_cmp_unique_1">示例：总指挥甲主张加同步开关。</string>
+    <string name="mock_cmp_unique_2">示例：总指挥乙主张 Provider 可替换层。</string>
+    <string name="mock_cmp_conflict_1">示例：甲要尽快同步，乙主张后置。</string>
+    <string name="mock_cmp_conflict_2">示例：甲允许云端密钥，乙只留本机。</string>
+    <string name="mock_cmp_risk_1">示例：密钥备份方案不明可能锁死用户。</string>
+    <string name="mock_cmp_risk_2">示例：测试数据可能被误认为真实输出。</string>
+    <string name="mock_cmp_unverified_1">示例：离线模型体积未实测。</string>
+    <string name="mock_cmp_unverified_2">示例：长讨论耗电未知。</string>
 </resources>

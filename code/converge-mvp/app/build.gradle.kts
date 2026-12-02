@@ -1,3 +1,6 @@
+import java.io.FileInputStream
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -18,19 +21,36 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // 正式签名：密钥库与口令来自根目录 keystore.properties（已 .gitignore，禁入库），
+    // 其次读环境变量 CVGAI_STORE_* / CVGAI_KEY_*；均缺失时 release 不签名（debug 构建不受影响）。
+    val keystoreProps = Properties().apply {
+        val f = rootProject.file("keystore.properties")
+        if (f.exists()) load(FileInputStream(f))
+    }
     signingConfigs {
-        create("release") {
-            storeFile = file("cvgai-release.jks")
-            storePassword = System.getenv("CVGAI_STORE_PASSWORD") ?: "cvgai2026"
-            keyAlias = "cvgai"
-            keyPassword = System.getenv("CVGAI_KEY_PASSWORD") ?: "cvgai2026"
+        if (keystoreProps.getProperty("storeFile") != null ||
+            System.getenv("CVGAI_STORE_PASSWORD") != null
+        ) {
+            create("release") {
+                storeFile = rootProject.file(
+                    keystoreProps.getProperty("storeFile")
+                        ?: System.getenv("CVGAI_STORE_FILE")
+                        ?: "app/cvgai-release.jks"
+                )
+                storePassword = keystoreProps.getProperty("storePassword")
+                    ?: System.getenv("CVGAI_STORE_PASSWORD") ?: ""
+                keyAlias = keystoreProps.getProperty("keyAlias")
+                    ?: System.getenv("CVGAI_KEY_ALIAS") ?: "cvgai"
+                keyPassword = keystoreProps.getProperty("keyPassword")
+                    ?: System.getenv("CVGAI_KEY_PASSWORD") ?: ""
+            }
         }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("release")
+            signingConfig = signingConfigs.findByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"

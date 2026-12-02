@@ -1,7 +1,7 @@
 # 工作交接 · CVGAI（Converge AI）
 
 > 本文件 = **本项目开工/交接唯一入口**。新会话先读本页，再按需跳项目内文档。
-> 最后更新：2026-12-02 21:39　阶段：**M0–M8 全部完成 + 主对话真实后端链路补齐**，回归全绿、release APK 已重建、本地已提交 `b699a0f`（工作区干净）。
+> 最后更新：2026-12-02　阶段：**M0–M8 全部完成 + 主对话真实后端链路补齐**。第 7 节三件事已落：公开仓库已推送（github.com/e290657/CVGAI）、正式签名密钥已处理、真机回归按用户决定跳过。
 
 ## 0 一句话现状
 
@@ -11,7 +11,7 @@ CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过
 
 需求原文 `E:\YOUXI\CVGAI\1.MD`（禁改）。
 
-**当前没有开发中的阶段任务**。本轮改动已本地提交 `b699a0f`（13 文件）。待做的是风影拍板的三件事（见第 7 节）。
+**当前没有开发中的阶段任务**。第 7 节待拍板三件事已落地：GitHub 公开仓库已创建并推送、正式签名密钥已重建并移除源码硬编码口令、真机回归按用户决定本轮跳过（脚本仍备，见缺口 G3）。
 
 ## 1 开工五条命令
 
@@ -92,11 +92,11 @@ CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过
 - `snapshot.py` 里的 `adb shell cat /sdcard/w.xml` 必须整体加引号，否则 Git Bash 会把路径转成本地路径而报错。
 - **读屏抢语义树**：天坦读屏前台时跑仪器测，会与 Compose 抢语义树焦点，am instrument 报"Process crashed"或"signal 9 Killed"（测试本身 30/30 全过）。用 `tools\a11y\run_instrumented.py` 跑，它自动停读屏→测→恢复。分类单跑也会因读屏状态不同而偶发假崩。
 
-## 7 需要风影拍板（不阻塞）
+## 7 待拍板三件事（已落 / 已跳过）
 
-1 **GitHub 公开仓库**：默认不创建，需点头。
-2 **真机回归**：脚本已备（缺口 G3），APK 可发真机；真机用 Google TalkBack 还是天坦读屏需定。
-3 **正式签名密钥**：当前 `code\converge-mvp\app\cvgai-release.jks` 是本地开发自签名（`.gitignore` 已排除），正式分发建议换受控密钥并收紧明文流量配置。
+1 **GitHub 公开仓库**：✅ 已创建并推送 → `https://github.com/e290657/CVGAI`（public，Apache-2.0）。推送前已清库：无 jks/apk/密钥入库，`build.gradle.kts` 硬编码口令已移除。
+2 **真机回归**：⏭️ 用户决定本轮不做测试，跳过（缺口 G3 脚本仍备，后续随时可跑；真机用 Google TalkBack 还是天坦读屏待定）。
+3 **正式签名密钥**：✅ 已处理。重建 `code\converge-mvp\app\cvgai-release.jks`（RSA 2048、有效期 10000 天、别名 `cvgai`，SHA-256 `0B:AA:AE:ED:76:2B:A5:88:89:D7:AF:49:E6:C4:A6:BA:97:D9:E3:DB:CF:2E:89:D3:B6:F2:69:E0:66:74:B8:B7`）；口令 32 位随机，存根目录 `keystore.properties`（已 `.gitignore`，禁入库）并登记 `E:\UZML\WYZV.MD`；`build.gradle.kts` 改为读 properties / 环境变量 `CVGAI_STORE_*` / `CVGAI_KEY_*`，无硬编码回退。release APK 已用新密钥重签，apksigner 验证 v2 通过（9.9 MB）。明文 HTTP 收紧仍留待后续（仅本地 mock 用，见安全审查中风险）。
 
 ## 8 仍未覆盖
 
@@ -141,3 +141,4 @@ CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过
 | 2026-12-02 晚 | 新增 `RealChatFlowTest` 7 项 + `tools\a11y\run_instrumented.py`（停读屏跑测避假崩） | 7/7 PASS |
 | 2026-12-02 晚 | 全量回归：仪器测 30/30、九页巡检 11 页 PASS、语义快照 9 页 PASS、发声 PASS；release APK 重建 | BUILD SUCCESSFUL，v2 签名有效 |
 | 2026-12-02 晚 | 本轮全部改动本地提交 | `b699a0f`，13 文件，工作区干净；GitHub 未推（待风影点头） |
+| 2026-12-02 晚 | 风影拍板三件事落地：创建并推送 GitHub 公开仓库、重建正式签名密钥并移除源码硬编码口令、真机回归按决定跳过 | 公开仓库 https://github.com/e290657/CVGAI；release APK 用新密钥 v2 签名 apksigner 验证通过（9.9 MB） |

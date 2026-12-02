@@ -45,7 +45,7 @@ fun DebateSetupScreen(
         SectionHeader(R.string.debate_participants_label)
         state.providers.forEach { provider ->
             ToggleRow(
-                text = stringResource(provider.nameRes),
+                text = provider.name,
                 checked = state.participants.contains(provider.id),
                 onClick = { state.toggleParticipant(provider.id) }
             )

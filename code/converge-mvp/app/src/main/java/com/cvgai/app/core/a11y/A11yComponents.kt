@@ -3,6 +3,7 @@ package com.cvgai.app.core.a11y
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
@@ -13,7 +14,6 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.foundation.focusable
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.material3.Button
@@ -34,6 +34,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.semantics.liveRegion
@@ -84,6 +85,17 @@ fun PageScaffold(
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
         content()
+
+        if (onBack != null) {
+            TextButton(
+                onClick = onBack,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 48.dp)
+            ) {
+                Text(stringResource(R.string.common_back_bottom))
+            }
+        }
     }
 
     LaunchedEffect(Unit) { titleFocus.requestFocus() }
@@ -153,14 +165,23 @@ fun ActionButton(
     enabled: Boolean = true,
     modifier: Modifier = Modifier
 ) {
+    val label = stringResource(textRes)
+    val unavailable = stringResource(R.string.common_unavailable)
     Button(
         onClick = onClick,
         enabled = enabled,
         modifier = modifier
             .fillMaxWidth()
             .heightIn(min = 48.dp)
+            // 读屏 tab 导航需要内容描述；不能用 mergeDescendants，否则会把 clickable 语义合并掉，
+            // 导致 uiautomator/读屏看到 clickable=false、focusable=false，tab 直接跳过按钮。
+            .focusable(true)
+            .semantics {
+                contentDescription = label
+                if (!enabled) stateDescription = unavailable
+            }
     ) {
-        Text(stringResource(textRes), style = MaterialTheme.typography.labelLarge)
+        Text(label, style = MaterialTheme.typography.labelLarge)
     }
 }
 
@@ -270,7 +291,8 @@ fun BulletRow(text: String) {
 }
 
 @Composable
-fun MockBadge(modifier: Modifier = Modifier) {    Text(
+fun MockBadge(modifier: Modifier = Modifier) {
+    Text(
         text = stringResource(R.string.common_mock_badge),
         style = MaterialTheme.typography.bodyMedium,
         color = MaterialTheme.colorScheme.tertiary,

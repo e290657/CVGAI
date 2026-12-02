@@ -1,0 +1,163 @@
+package com.cvgai.app.data.provider
+
+import com.cvgai.app.core.provider.ChatChunk
+import com.cvgai.app.core.provider.ChatRequest
+import com.cvgai.app.core.provider.ChatResult
+import com.cvgai.app.core.provider.ProviderError
+import com.cvgai.app.core.provider.ProviderErrorKind
+import com.cvgai.app.core.provider.ProviderErrorNormalizer
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.withContext
+import org.json.JSONArray
+import org.json.JSONObject
+import java.io.BufferedReader
+import java.io.InputStreamReader
+import java.net.HttpURLConnection
+import java.net.URL
+import java.nio.charset.StandardCharsets
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.atomic.AtomicBoolean
+
+/** OpenAI 兼容 Provider 适配器：非流式 + SSE 流式 + 错误归一 + 取消。 */
+class OpenAiCompatibleAdapter {
+
+    private val cancelled = ConcurrentHashMap<String, AtomicBoolean>()
+
+    fun cancel(requestId: String) {
+        cancelled[requestId]?.set(true)
+    }
+
+    suspend fun validate(baseUrl: String, apiKey: String): Result<Boolean> = withContext(Dispatchers.IO) {
+        runCatching {
+            requireKey(apiKey)
+            val connection = open("$baseUrl/models", apiKey, "GET", null, false)
+            try {
+                val code = connection.responseCode
+                if (code !in 200..299) return@runCatching throw HttpException(code)
+                true
+            } finally {
+                connection.disconnect()
+            }
+        }.recoverCatching { throwable -> throw normalize(throwable) }
+    }
+
+    suspend fun send(
+        request: ChatRequest,
+        baseUrl: String,
+        apiKey: String,
+        timeoutMs: Int = 15_000
+    ): Result<ChatResult> = withContext(Dispatchers.IO) {
+        runCatching {
+            requireKey(apiKey)
+            val payload = JSONObject()
+                .put("model", request.model)
+                .put("stream", false)
+                .put("messages", JSONArray().apply {
+                    request.messages.forEach { put(JSONObject().put("role", it.role).put("content", it.content)) }
+                })
+                .toString()
+            val connection = open("$baseUrl/chat/completions", apiKey, "POST", payload, false, timeoutMs)
+            try {
+                val code = connection.responseCode
+                if (code !in 200..299) throw HttpException(code)
+                val body = connection.inputStream.bufferedReader().use { it.readText() }
+                val text = JSONObject(body)
+                    .getJSONArray("choices")
+                    .getJSONObject(0)
+                    .getJSONObject("message")
+                    .optString("content", "")
+                ChatResult(text, request.requestId)
+            } finally {
+                connection.disconnect()
+            }
+        }.recoverCatching { throwable -> throw normalize(throwable) }
+    }
+
+    fun stream(
+        request: ChatRequest,
+        baseUrl: String,
+        apiKey: String,
+        timeoutMs: Int = 15_000
+    ): Flow<ChatChunk> = callbackFlow {
+        val flag = AtomicBoolean(false)
+        cancelled[request.requestId] = flag
+        try {
+            requireKey(apiKey)
+            val payload = JSONObject()
+                .put("model", request.model)
+                .put("stream", true)
+                .put("messages", JSONArray().apply {
+                    request.messages.forEach { put(JSONObject().put("role", it.role).put("content", it.content)) }
+                })
+                .toString()
+            val connection = open("$baseUrl/chat/completions", apiKey, "POST", payload, true, timeoutMs)
+            try {
+                val code = connection.responseCode
+                if (code !in 200..299) throw HttpException(code)
+                val reader = BufferedReader(InputStreamReader(connection.inputStream, StandardCharsets.UTF_8))
+                reader.useLines { lines ->
+                    for (line in lines) {
+                        if (flag.get()) break
+                        if (!line.startsWith("data:")) continue
+                        val data = line.removePrefix("data:").trim()
+                        if (data == "[DONE]") {
+                            trySend(ChatChunk("", true))
+                            break
+                        }
+                        val delta = JSONObject(data)
+                            .getJSONArray("choices")
+                            .getJSONObject(0)
+                            .optJSONObject("delta")
+                            ?.optString("content", "")
+                        if (!delta.isNullOrEmpty()) trySend(ChatChunk(delta, false))
+                    }
+                }
+            } finally {
+                connection.disconnect()
+            }
+        } catch (throwable: Throwable) {
+            close(normalize(throwable))
+        }
+        cancelled.remove(request.requestId)
+        close()
+    }
+
+    private fun open(
+        url: String,
+        apiKey: String,
+        method: String,
+        payload: String?,
+        stream: Boolean,
+        timeoutMs: Int = 15_000
+    ): HttpURLConnection {
+        val connection = URL(url).openConnection() as HttpURLConnection
+        connection.requestMethod = method
+        connection.connectTimeout = timeoutMs
+        connection.readTimeout = timeoutMs
+        connection.setRequestProperty("Authorization", "Bearer $apiKey")
+        connection.setRequestProperty("Content-Type", "application/json")
+        if (stream) connection.setRequestProperty("Accept", "text/event-stream")
+        if (payload != null) {
+            connection.doOutput = true
+            connection.outputStream.use { it.write(payload.toByteArray(StandardCharsets.UTF_8)) }
+        }
+        return connection
+    }
+
+    /** 密钥为空属于凭据问题，必须在建连前归一为 AUTH，避免被网络失败误判。 */
+    private fun requireKey(apiKey: String) {
+        if (apiKey.isBlank()) {
+            throw ProviderError(ProviderErrorKind.AUTH, "密钥无效，请重新设置")
+        }
+    }
+
+    private fun normalize(throwable: Throwable): ProviderError = when (throwable) {
+        is ProviderError -> throwable
+        is HttpException -> ProviderErrorNormalizer.fromHttp(throwable.status)
+        else -> ProviderErrorNormalizer.fromException(throwable)
+    }
+
+    private class HttpException(val status: Int) : Exception("HTTP $status")
+}

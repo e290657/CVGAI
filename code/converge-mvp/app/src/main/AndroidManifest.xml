@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- 唯一化权限名：随机后缀防权限抢占；广播 + DeepLink 入口共用。 -->
+    <permission
+        android:name="com.cvgai.app.permission.BRIDGE_a1b2c3d4e5f60718"
+        android:protectionLevel="signature" />
+
     <application
+        android:allowBackup="false"
+        android:usesCleartextTraffic="true"
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/Theme.CVGAIMVP">
@@ -14,6 +23,29 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".feature.bridge.BridgeActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="com.cvgai.app.permission.BRIDGE_a1b2c3d4e5f60718"
+            android:theme="@style/Theme.CVGAIMVP">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="cvgai" android:host="bridge" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".core.bridge.BridgeReceiver"
+            android:exported="true"
+            android:permission="com.cvgai.app.permission.BRIDGE_a1b2c3d4e5f60718">
+            <intent-filter>
+                <action android:name="com.cvgai.app.BRIDGE_SUBMIT" />
+            </intent-filter>
+        </receiver>
     </application>
 
 </manifest>

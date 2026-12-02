@@ -11,7 +11,6 @@ import com.cvgai.app.core.a11y.MockBadge
 import com.cvgai.app.core.a11y.PageScaffold
 import com.cvgai.app.core.a11y.SectionHeaderText
 import com.cvgai.app.core.state.AppState
-import com.cvgai.app.data.mock.MockRepository
 
 @Composable
 fun DebateRunScreen(
@@ -30,7 +29,7 @@ fun DebateRunScreen(
         )
         InfoRow(
             label = stringResource(R.string.debate_rounds_label),
-            value = stringResource(R.string.debate_rounds_value, state.rounds)
+            value = stringResource(R.string.debate_rounds_value, state.roundsDone)
         )
         LiveStatus(
             text = stringResource(
@@ -38,26 +37,43 @@ fun DebateRunScreen(
                 else R.string.debate_status_running
             )
         )
+        if (state.debateRunning) {
+            LiveStatus(stringResource(R.string.debate_real_running))
+        }
+        if (state.debateError.isNotBlank()) {
+            LiveStatus(state.debateError)
+        }
 
         var currentRound = 0
-        MockRepository.debateTurns.forEach { turn ->
+        state.debateTurns.forEach { turn ->
             if (turn.round != currentRound) {
                 currentRound = turn.round
                 SectionHeaderText(stringResource(R.string.debate_round_fmt, turn.round))
             }
-            key(turn.textRes) {
-                InfoRow(
-                    label = stringResource(turn.speakerRes),
-                    value = stringResource(turn.textRes)
-                )
+            key(turn.text + turn.round) {
+                InfoRow(label = turn.speaker, value = turn.text)
             }
         }
 
         ActionButton(
             textRes = if (state.debatePaused) R.string.debate_run_resume else R.string.debate_run_pause,
-            onClick = { state.debatePaused = !state.debatePaused }
+            onClick = { state.toggleDebatePause() }
         )
-        ActionButton(textRes = R.string.debate_run_report, onClick = onReport)
+        ActionButton(
+            textRes = R.string.debate_next_round,
+            enabled = !state.debatePaused && state.roundsDone < state.rounds,
+            onClick = { state.nextDebateRound() }
+        )
+        if (state.statusLine.isNotBlank()) {
+            LiveStatus(state.statusLine)
+        }
+        ActionButton(
+            textRes = R.string.debate_run_report,
+            onClick = {
+                if (!state.reportsGenerated) state.generateReports()
+                onReport()
+            }
+        )
         MockBadge()
     }
 }

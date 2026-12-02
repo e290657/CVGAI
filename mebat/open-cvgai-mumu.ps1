@@ -82,8 +82,20 @@ Write-Host "root check: $root"
 if ($root -notmatch "uid=0") { Write-Host "WARN: su 0 failed; emulator may not be rooted" -ForegroundColor Yellow }
 
 # 4) keep TalkBack + Chinese TTS on (idempotent)
-Step "enable TalkBack + TTS"
-& $Adb -s $dev shell settings put secure enabled_accessibility_services com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService | Out-Null
+Step "enable TianTan screen reader + appletts TTS"
+Step "ensure reader + TTS packages installed"
+$apkDir = "E:\youxi\CVGAI\tools\mumu\apks"
+$pkgs = (& $Adb -s $dev shell pm list packages) -join ""
+if ($pkgs -notmatch "com\.android\.appletts") {
+  $ttsApk = Join-Path $apkDir "appletts.apk"
+  if (Test-Path $ttsApk) { Step "install appletts TTS"; & $Adb -s $dev install -r $ttsApk | Out-Null }
+}
+if ($pkgs -notmatch "com\.bjbyhd\.screenreader_huawei") {
+  $readerApk = Join-Path $apkDir "tiantan-screenreader.apk"
+  if (Test-Path $readerApk) { Step "install TianTan reader"; & $Adb -s $dev install -r $readerApk | Out-Null }
+}
+& $Adb -s $dev shell pm enable com.bjbyhd.screenreader_huawei | Out-Null
+& $Adb -s $dev shell settings put secure enabled_accessibility_services com.bjbyhd.screenreader_huawei/com.bjbyhd.screenreader_huawei.ScreenReaderService | Out-Null
 & $Adb -s $dev shell settings put secure accessibility_enabled 1 | Out-Null
 & $Adb -s $dev shell settings put secure tts_default_synth com.android.appletts | Out-Null
 & $Adb -s $dev shell settings put secure enabled_tts_providers com.android.appletts | Out-Null
@@ -121,4 +133,4 @@ if ($Scrcpy) {
 
 Write-Host ""
 Write-Host "OK. device=$dev package=$Package" -ForegroundColor Green
-Write-Host "TalkBack check: open Settings > Accessibility, or press the TalkBack shortcut."
+Write-Host "TianTan reader bound + appletts TTS on. Verify speech: tools\talkback\verify_voice.py --serial $dev"

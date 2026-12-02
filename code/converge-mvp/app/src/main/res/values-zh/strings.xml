@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">Converge AI</string>
 
+        <string name="common_back_bottom">返回上级</string>
     <string name="common_back">返回</string>
     <string name="common_mock_badge">测试数据</string>
     <string name="common_loading">加载中</string>
@@ -9,6 +10,7 @@
     <string name="common_error">出错了</string>
     <string name="common_selected">已选中</string>
     <string name="common_unselected">未选中</string>
+    <string name="common_unavailable">不可用</string>
     <string name="session_message_count">%1$d 条消息</string>
 
     <string name="onboarding_title">欢迎使用 Converge AI</string>
@@ -167,4 +169,80 @@
     <string name="mock_cmp_risk_2">示例：测试数据可能被误认为真实输出。</string>
     <string name="mock_cmp_unverified_1">示例：离线模型体积未实测。</string>
     <string name="mock_cmp_unverified_2">示例：长讨论耗电未知。</string>
+
+    <string name="mock_evidence_1">示例证据：项目章程产品原则。</string>
+    <string name="mock_evidence_2">示例证据：M0 验收报告。</string>
+    <string name="mock_evidence_3">示例证据：无障碍规范第一节。</string>
+    <string name="mock_evidence_4">示例证据：总指挥甲报告第二节。</string>
+    <string name="mock_evidence_5">示例证据：总指挥乙结论。</string>
+    <string name="mock_evidence_6">示例证据：两份报告对时间分歧。</string>
+    <string name="mock_evidence_7">示例证据：两份报告对密钥存储分歧。</string>
+    <string name="mock_evidence_8">示例证据：备份方案未定。</string>
+    <string name="mock_evidence_9">示例证据：测试数据可能被误读。</string>
+    <string name="mock_evidence_10">示例证据：尚无实测数据。</string>
+    <string name="mock_evidence_11">示例证据：尚无耗电测试。</string>
+    <string name="compare_confidence_high">置信度高</string>
+    <string name="compare_confidence_mid">置信度中</string>
+    <string name="compare_confidence_low">置信度低</string>
+    <string name="compare_evidence">证据</string>
+    <string name="compare_export">导出比较</string>
+    <string name="compare_exported">比较结果已按示例导出</string>
+    <string name="compare_disclaimer">由 AI 生成，需人工核验</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_confirm">确定</string>
+    <string name="common_save">保存</string>
+    <string name="common_add">添加</string>
+    <string name="common_delete">删除</string>
+    <string name="common_edit">编辑</string>
+    <string name="session_new">新建会话</string>
+    <string name="session_rename">重命名会话</string>
+    <string name="session_delete">删除会话</string>
+    <string name="session_create">创建会话</string>
+    <string name="session_name_hint">会话名称</string>
+    <string name="session_empty">暂无消息</string>
+    <string name="provider_add">添加服务</string>
+    <string name="provider_name_hint">服务名称</string>
+    <string name="provider_base_hint">接口地址，以 /v1 结尾</string>
+    <string name="provider_model_hint">模型名称</string>
+    <string name="provider_save">保存服务</string>
+    <string name="provider_delete">删除服务</string>
+    <string name="provider_enable">启用服务</string>
+    <string name="provider_disable">停用服务</string>
+    <string name="provider_base_label">接口地址</string>
+    <string name="chat_streaming">正在生成示例回复</string>
+    <string name="chat_stopped">已停止</string>
+    <string name="chat_empty_hint">请先输入内容</string>
+    <string name="debate_next_round">下一轮</string>
+    <string name="debate_round_done">本轮完成</string>
+    <string name="debate_absent">有模型缺席，本轮继续</string>
+    <string name="report_generate">生成示例报告</string>
+    <string name="report_ready">示例报告已生成</string>
+    <string name="report_key_evidence">关键依据</string>
+    <string name="report_diff">与其他观点的差异</string>
+    <string name="report_recommendation">建议</string>
+    <string name="provider_key_set">设置密钥</string>
+    <string name="provider_key_hint">密钥，存于本机安全库</string>
+    <string name="provider_key_saved">密钥已保存到本机</string>
+    <string name="provider_key_ref">已存密钥</string>
+    <string name="workspace_real_send">用真实服务发送</string>
+    <string name="workspace_real_reply">真实回复：%1$s</string>
+    <string name="workspace_real_error">服务错误：%1$s</string>
+    <string name="workspace_no_key">尚未配置服务密钥</string>
+    <!-- M6 多模型讨论 -->
+    <string name="debate_real_start">开始真实讨论</string>
+    <string name="debate_real_running">模型正在讨论...</string>
+    <string name="debate_real_done">讨论完成</string>
+    <string name="debate_real_error">讨论失败：%1$s</string>
+    <string name="debate_need_two_models">请至少选择两个已配置的模型</string>
+    <string name="debate_mock_fallback">密钥未配置，展示测试数据</string>
+    <string name="debate_cross_question">交叉质疑</string>
+    <string name="report_independent">独立报告</string>
+    <string name="report_model">模型</string>
+    <string name="report_evidence">证据</string>
+    <string name="report_stance">立场</string>
+    <string name="compare_independent">独立报告对比</string>
+    <string name="compare_differences">观点差异</string>
+    <string name="workspace_input_a11y">消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。</string>
+    <string name="workspace_need_input">请先输入消息</string>
+    <string name="workspace_busy">正在生成回复，请稍候</string>
 </resources>

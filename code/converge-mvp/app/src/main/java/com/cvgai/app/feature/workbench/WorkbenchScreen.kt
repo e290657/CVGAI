@@ -10,7 +10,6 @@ import com.cvgai.app.core.a11y.MockBadge
 import com.cvgai.app.core.a11y.PageScaffold
 import com.cvgai.app.core.a11y.SectionHeader
 import com.cvgai.app.core.state.AppState
-import com.cvgai.app.data.mock.MockRepository
 
 @Composable
 fun WorkbenchScreen(
@@ -28,22 +27,21 @@ fun WorkbenchScreen(
     ) {
         InfoRow(
             label = stringResource(R.string.workbench_title),
-            value = stringResource(
-                R.string.workbench_status,
-                state.messages.size,
-                state.providers.size
-            )
+            value = stringResource(R.string.workbench_status, state.sessions.size, state.providers.size)
         )
 
         SectionHeader(R.string.workbench_recent_title)
-        MockRepository.sessions.forEach { session ->
+        state.sessions.forEach { session ->
             key(session.id) {
                 InfoRow(
-                    label = stringResource(session.titleRes),
-                    value = stringResource(session.timeRes),
-                    status = stringResource(R.string.session_message_count, session.messageCount),
+                    label = session.title,
+                    value = session.time,
+                    status = stringResource(R.string.session_message_count, session.messages.size),
                     onClickLabel = stringResource(R.string.workbench_open_sessions),
-                    onClick = onNewTask
+                    onClick = {
+                        state.selectSession(session.id)
+                        onNewTask()
+                    }
                 )
             }
         }

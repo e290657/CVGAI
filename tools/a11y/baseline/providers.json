@@ -1,7 +1,7 @@
 {
   "page": "providers",
   "serial": "127.0.0.1:16448",
-  "node_count": 39,
+  "node_count": 61,
   "nodes": [
     {
       "text": "",
@@ -9,7 +9,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -17,7 +17,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -25,7 +25,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -33,7 +33,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.FrameLayout",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -41,7 +41,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.FrameLayout",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -49,7 +49,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.LinearLayout",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -57,7 +57,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.ScrollView",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
     },
     {
       "text": "",
@@ -65,7 +65,55 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "androidx.compose.ui.platform.ComposeView",
-      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 DeepSeek 兼容接口 deepseek-chat 可用 接口地址 https://api.deepseek.com/v1 测试 DeepSeek 兼容接口 设置密钥 停用服务 删除服务 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 接口地址 https://api.openai.com/v1 测试 OpenAI 兼容接口 设置密钥 停用服务 删除服务 本地 Ollama bonsai25:27b 已停用 接口地址 http://127.0.0.1:11434/v1 测试 本地 Ollama"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1066][872,1132]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1149][872,1215]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1232][872,1298]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1315][872,1409]",
+      "class": "android.view.View",
+      "subtree": "本地 Ollama bonsai25:27b 已停用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1426][872,1520]",
+      "class": "android.view.View",
+      "subtree": "接口地址 http://127.0.0.1:11434/v1"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1537][872,1600]",
+      "class": "android.widget.Button",
+      "subtree": ""
     },
     {
       "text": "",
@@ -79,7 +127,7 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,271][872,365]",
+      "bounds": "[28,207][872,301]",
       "class": "android.view.View",
       "subtree": "DeepSeek 兼容接口 deepseek-chat 可用"
     },
@@ -87,7 +135,15 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,382][872,448]",
+      "bounds": "[28,318][872,412]",
+      "class": "android.view.View",
+      "subtree": "接口地址 https://api.deepseek.com/v1"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,429][872,495]",
       "class": "android.widget.Button",
       "subtree": ""
     },
@@ -95,7 +151,31 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,465][872,559]",
+      "bounds": "[28,512][872,578]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,595][872,661]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,678][872,744]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,761][872,855]",
       "class": "android.view.View",
       "subtree": "OpenAI 兼容接口 gpt-4.1-mini 未配密钥"
     },
@@ -103,33 +183,49 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,576][872,642]",
+      "bounds": "[28,872][872,966]",
+      "class": "android.view.View",
+      "subtree": "接口地址 https://api.openai.com/v1"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,983][872,1049]",
       "class": "android.widget.Button",
       "subtree": ""
     },
     {
       "text": "",
       "content-desc": "",
-      "clickable": false,
-      "bounds": "[28,659][872,753]",
+      "clickable": true,
+      "bounds": "[28,1066][872,1132]",
       "class": "android.view.View",
-      "subtree": "本地 Ollama bonsai25:27b 已停用"
+      "subtree": "设置密钥"
     },
     {
       "text": "",
       "content-desc": "",
-      "clickable": false,
-      "bounds": "[28,770][872,836]",
-      "class": "android.widget.Button",
-      "subtree": ""
+      "clickable": true,
+      "bounds": "[28,1149][872,1215]",
+      "class": "android.view.View",
+      "subtree": "停用服务"
     },
     {
       "text": "",
       "content-desc": "",
-      "clickable": false,
-      "bounds": "[28,853][872,947]",
+      "clickable": true,
+      "bounds": "[28,1232][872,1298]",
       "class": "android.view.View",
-      "subtree": "密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+      "subtree": "删除服务"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1537][872,1600]",
+      "class": "android.view.View",
+      "subtree": "测试 本地 Ollama"
     },
     {
       "text": "",
@@ -143,7 +239,7 @@
       "text": "",
       "content-desc": "",
       "clickable": true,
-      "bounds": "[28,382][872,448]",
+      "bounds": "[28,429][872,495]",
       "class": "android.view.View",
       "subtree": "测试 DeepSeek 兼容接口"
     },
@@ -151,23 +247,39 @@
       "text": "",
       "content-desc": "",
       "clickable": true,
-      "bounds": "[28,576][872,642]",
+      "bounds": "[28,512][872,578]",
       "class": "android.view.View",
-      "subtree": "测试 OpenAI 兼容接口"
+      "subtree": "设置密钥"
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": true,
-      "bounds": "[28,770][872,836]",
+      "bounds": "[28,595][872,661]",
       "class": "android.view.View",
-      "subtree": "测试 本地 Ollama"
+      "subtree": "停用服务"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,678][872,744]",
+      "class": "android.view.View",
+      "subtree": "删除服务"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,983][872,1049]",
+      "class": "android.view.View",
+      "subtree": "测试 OpenAI 兼容接口"
     },
     {
       "text": "DeepSeek 兼容接口",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,288][261,324]",
+      "bounds": "[50,224][261,260]",
       "class": "android.widget.TextView",
       "subtree": "DeepSeek 兼容接口"
     },
@@ -175,7 +287,7 @@
       "text": "OpenAI 兼容接口",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,482][232,518]",
+      "bounds": "[50,778][232,814]",
       "class": "android.widget.TextView",
       "subtree": "OpenAI 兼容接口"
     },
@@ -183,7 +295,7 @@
       "text": "bonsai25:27b",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,712][169,736]",
+      "bounds": "[50,1368][169,1392]",
       "class": "android.widget.TextView",
       "subtree": "bonsai25:27b"
     },
@@ -191,7 +303,7 @@
       "text": "deepseek-chat",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,324][181,348]",
+      "bounds": "[50,260][181,284]",
       "class": "android.widget.TextView",
       "subtree": "deepseek-chat"
     },
@@ -199,23 +311,71 @@
       "text": "gpt-4.1-mini",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,518][157,542]",
+      "bounds": "[50,814][157,838]",
       "class": "android.widget.TextView",
       "subtree": "gpt-4.1-mini"
     },
     {
-      "text": "不强制账号，默认无遥测，默认不上传；密钥只留本机。",
+      "text": "http://127.0.0.1:11434/v1",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,906][550,930]",
+      "bounds": "[50,1479][275,1503]",
       "class": "android.widget.TextView",
-      "subtree": "不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+      "subtree": "http://127.0.0.1:11434/v1"
+    },
+    {
+      "text": "https://api.deepseek.com/v1",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,371][306,395]",
+      "class": "android.widget.TextView",
+      "subtree": "https://api.deepseek.com/v1"
+    },
+    {
+      "text": "https://api.openai.com/v1",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,925][280,949]",
+      "class": "android.widget.TextView",
+      "subtree": "https://api.openai.com/v1"
+    },
+    {
+      "text": "停用服务",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,1167][494,1198]",
+      "class": "android.widget.TextView",
+      "subtree": "停用服务"
+    },
+    {
+      "text": "停用服务",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,613][494,644]",
+      "class": "android.widget.TextView",
+      "subtree": "停用服务"
+    },
+    {
+      "text": "删除服务",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,1250][494,1281]",
+      "class": "android.widget.TextView",
+      "subtree": "删除服务"
+    },
+    {
+      "text": "删除服务",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,696][494,727]",
+      "class": "android.widget.TextView",
+      "subtree": "删除服务"
     },
     {
       "text": "可用",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[806,306][850,331]",
+      "bounds": "[806,242][850,267]",
       "class": "android.widget.TextView",
       "subtree": "可用"
     },
@@ -228,20 +388,36 @@
       "subtree": "密钥只留本机，默认不上传任何内容。"
     },
     {
-      "text": "密钥存于账户总账，不写入源码。",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[50,870][410,906]",
-      "class": "android.widget.TextView",
-      "subtree": "密钥存于账户总账，不写入源码。"
-    },
-    {
       "text": "已停用",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[784,694][850,719]",
+      "bounds": "[784,1350][850,1375]",
       "class": "android.widget.TextView",
       "subtree": "已停用"
+    },
+    {
+      "text": "接口地址",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1443][146,1479]",
+      "class": "android.widget.TextView",
+      "subtree": "接口地址"
+    },
+    {
+      "text": "接口地址",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,335][146,371]",
+      "class": "android.widget.TextView",
+      "subtree": "接口地址"
+    },
+    {
+      "text": "接口地址",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,889][146,925]",
+      "class": "android.widget.TextView",
+      "subtree": "接口地址"
     },
     {
       "text": "服务管理",
@@ -252,18 +428,10 @@
       "subtree": "服务管理"
     },
     {
-      "text": "服务管理",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[28,218][872,254]",
-      "class": "android.widget.TextView",
-      "subtree": "服务管理"
-    },
-    {
       "text": "未配密钥",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[762,500][850,525]",
+      "bounds": "[762,796][850,821]",
       "class": "android.widget.TextView",
       "subtree": "未配密钥"
     },
@@ -271,7 +439,7 @@
       "text": "本地 Ollama",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,676][180,712]",
+      "bounds": "[50,1332][180,1368]",
       "class": "android.widget.TextView",
       "subtree": "本地 Ollama"
     },
@@ -279,7 +447,7 @@
       "text": "测试 DeepSeek 兼容接口",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[330,400][570,431]",
+      "bounds": "[330,447][570,478]",
       "class": "android.widget.TextView",
       "subtree": "测试 DeepSeek 兼容接口"
     },
@@ -287,7 +455,7 @@
       "text": "测试 OpenAI 兼容接口",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[343,594][557,625]",
+      "bounds": "[343,1001][557,1032]",
       "class": "android.widget.TextView",
       "subtree": "测试 OpenAI 兼容接口"
     },
@@ -295,17 +463,25 @@
       "text": "测试 本地 Ollama",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[366,788][534,819]",
+      "bounds": "[366,1555][534,1586]",
       "class": "android.widget.TextView",
       "subtree": "测试 本地 Ollama"
     },
     {
-      "text": "测试数据",
+      "text": "设置密钥",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,964][108,988]",
+      "bounds": "[406,1084][494,1115]",
       "class": "android.widget.TextView",
-      "subtree": "测试数据"
+      "subtree": "设置密钥"
+    },
+    {
+      "text": "设置密钥",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,530][494,561]",
+      "class": "android.widget.TextView",
+      "subtree": "设置密钥"
     },
     {
       "text": "返回",

@@ -1,7 +1,7 @@
 {
   "page": "workspace",
   "serial": "127.0.0.1:16448",
-  "node_count": 49,
+  "node_count": 61,
   "nodes": [
     {
       "text": "",
@@ -9,7 +9,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -17,7 +17,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -25,7 +25,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -33,7 +33,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.FrameLayout",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -41,7 +41,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.FrameLayout",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -49,7 +49,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.LinearLayout",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -57,7 +57,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.ScrollView",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
@@ -65,21 +65,21 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "androidx.compose.ui.platform.ComposeView",
-      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 2 条消息 对比三个模型的回答 昨天 21:05 2 条消息 读屏焦点顺序讨论 11月30日 0 条消息 新建会话 新建会话 重命名会话 重命名会话 删除会话 删除会话 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息 发送 发送 尚未配置服务密钥 测试数据 返回上级"
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,1041][872,1128]",
+      "bounds": "[28,1075][872,1162]",
       "class": "android.view.View",
-      "subtree": "AI 示例回答：密钥存于本机加密库，不发送到其它地方。"
+      "subtree": "AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。"
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,1156][872,1236]",
+      "bounds": "[28,1190][872,1270]",
       "class": "android.view.View",
       "subtree": ""
     },
@@ -87,7 +87,15 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,1253][872,1319]",
+      "bounds": "[28,1287][872,1353]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1456][872,1522]",
       "class": "android.widget.Button",
       "subtree": ""
     },
@@ -103,31 +111,31 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,271][872,365]",
-      "class": "android.view.View",
-      "subtree": "评审：离线优先 今天 10:20 12 条消息"
+      "bounds": "[28,604][872,670]",
+      "class": "android.widget.Button",
+      "subtree": ""
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,382][872,476]",
-      "class": "android.view.View",
-      "subtree": "对比三个模型的回答 昨天 21:05 8 条消息"
+      "bounds": "[28,687][872,753]",
+      "class": "android.widget.Button",
+      "subtree": ""
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,493][872,587]",
-      "class": "android.view.View",
-      "subtree": "读屏焦点顺序讨论 11月30日 5 条消息"
+      "bounds": "[28,770][872,836]",
+      "class": "android.widget.Button",
+      "subtree": ""
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,604][872,698]",
+      "bounds": "[28,853][872,947]",
       "class": "android.view.View",
       "subtree": "当前模型 示例模型甲"
     },
@@ -135,7 +143,7 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,715][872,809]",
+      "bounds": "[28,964][872,1058]",
       "class": "android.view.View",
       "subtree": "你 这个应用能完全离线用吗"
     },
@@ -143,23 +151,7 @@
       "text": "",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,826][872,913]",
-      "class": "android.view.View",
-      "subtree": "AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。"
-    },
-    {
-      "text": "",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[28,930][872,1024]",
-      "class": "android.view.View",
-      "subtree": "你 那密钥就留在设备上。"
-    },
-    {
-      "text": "",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[50,1163][850,1229]",
+      "bounds": "[50,1197][850,1263]",
       "class": "android.view.View",
       "subtree": ""
     },
@@ -167,17 +159,25 @@
       "text": "",
       "content-desc": "",
       "clickable": true,
-      "bounds": "[28,1145][872,1236]",
+      "bounds": "[28,1179][872,1270]",
       "class": "android.widget.EditText",
-      "subtree": "输入消息"
+      "subtree": "消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。 输入消息"
     },
     {
       "text": "",
       "content-desc": "",
       "clickable": true,
-      "bounds": "[28,1253][872,1319]",
+      "bounds": "[28,1287][872,1353]",
       "class": "android.view.View",
-      "subtree": "发送"
+      "subtree": "发送 发送"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1456][872,1522]",
+      "class": "android.view.View",
+      "subtree": "返回上级"
     },
     {
       "text": "",
@@ -188,6 +188,102 @@
       "subtree": "返回"
     },
     {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,271][872,365]",
+      "class": "android.view.View",
+      "subtree": "评审：离线优先 今天 10:20 2 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,382][872,476]",
+      "class": "android.view.View",
+      "subtree": "对比三个模型的回答 昨天 21:05 2 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,493][872,587]",
+      "class": "android.view.View",
+      "subtree": "读屏焦点顺序讨论 11月30日 0 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,604][872,670]",
+      "class": "android.view.View",
+      "subtree": "新建会话 新建会话"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,687][872,753]",
+      "class": "android.view.View",
+      "subtree": "重命名会话 重命名会话"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,770][872,836]",
+      "class": "android.view.View",
+      "subtree": "删除会话 删除会话"
+    },
+    {
+      "text": "",
+      "content-desc": "删除会话",
+      "clickable": false,
+      "bounds": "[28,770][872,836]",
+      "class": "android.view.View",
+      "subtree": "删除会话"
+    },
+    {
+      "text": "",
+      "content-desc": "发送",
+      "clickable": false,
+      "bounds": "[28,1287][872,1353]",
+      "class": "android.view.View",
+      "subtree": "发送"
+    },
+    {
+      "text": "",
+      "content-desc": "新建会话",
+      "clickable": false,
+      "bounds": "[28,604][872,670]",
+      "class": "android.view.View",
+      "subtree": "新建会话"
+    },
+    {
+      "text": "",
+      "content-desc": "消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。",
+      "clickable": false,
+      "bounds": "[28,1179][872,1270]",
+      "class": "android.view.View",
+      "subtree": "消息输入框。输入消息后按键盘发送键，或向下移动到发送按钮。"
+    },
+    {
+      "text": "",
+      "content-desc": "重命名会话",
+      "clickable": false,
+      "bounds": "[28,687][872,753]",
+      "class": "android.view.View",
+      "subtree": "重命名会话"
+    },
+    {
+      "text": "0 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[766,528][850,553]",
+      "class": "android.widget.TextView",
+      "subtree": "0 条消息"
+    },
+    {
       "text": "11月30日",
       "content-desc": "",
       "clickable": false,
@@ -196,42 +292,26 @@
       "subtree": "11月30日"
     },
     {
-      "text": "12 条消息",
+      "text": "2 条消息",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[753,306][850,331]",
+      "bounds": "[766,306][850,331]",
       "class": "android.widget.TextView",
-      "subtree": "12 条消息"
+      "subtree": "2 条消息"
     },
     {
-      "text": "5 条消息",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[766,528][850,553]",
-      "class": "android.widget.TextView",
-      "subtree": "5 条消息"
-    },
-    {
-      "text": "8 条消息",
+      "text": "2 条消息",
       "content-desc": "",
       "clickable": false,
       "bounds": "[766,417][850,442]",
       "class": "android.widget.TextView",
-      "subtree": "8 条消息"
+      "subtree": "2 条消息"
     },
     {
       "text": "AI",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,1058][73,1087]",
-      "class": "android.widget.TextView",
-      "subtree": "AI"
-    },
-    {
-      "text": "AI",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[50,843][73,872]",
+      "bounds": "[50,1092][73,1121]",
       "class": "android.widget.TextView",
       "subtree": "AI"
     },
@@ -263,23 +343,23 @@
       "text": "你",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,732][74,768]",
+      "bounds": "[50,981][74,1017]",
       "class": "android.widget.TextView",
       "subtree": "你"
     },
     {
-      "text": "你",
+      "text": "删除会话",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,947][74,983]",
+      "bounds": "[406,791][494,816]",
       "class": "android.widget.TextView",
-      "subtree": "你"
+      "subtree": "删除会话"
     },
     {
       "text": "发送",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[428,1274][472,1299]",
+      "bounds": "[428,1308][472,1333]",
       "class": "android.widget.TextView",
       "subtree": "发送"
     },
@@ -300,12 +380,28 @@
       "subtree": "对话"
     },
     {
+      "text": "尚未配置服务密钥",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1370][872,1398]",
+      "class": "android.widget.TextView",
+      "subtree": "尚未配置服务密钥"
+    },
+    {
       "text": "当前模型",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,621][146,657]",
+      "bounds": "[50,870][146,906]",
       "class": "android.widget.TextView",
       "subtree": "当前模型"
+    },
+    {
+      "text": "新建会话",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,625][494,650]",
+      "class": "android.widget.TextView",
+      "subtree": "新建会话"
     },
     {
       "text": "昨天 21:05",
@@ -319,7 +415,7 @@
       "text": "测试数据",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[28,1336][108,1360]",
+      "bounds": "[28,1415][108,1439]",
       "class": "android.widget.TextView",
       "subtree": "测试数据"
     },
@@ -327,23 +423,15 @@
       "text": "示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,872][630,896]",
+      "bounds": "[50,1121][630,1145]",
       "class": "android.widget.TextView",
       "subtree": "示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。"
-    },
-    {
-      "text": "示例回答：密钥存于本机加密库，不发送到其它地方。",
-      "content-desc": "",
-      "clickable": false,
-      "bounds": "[50,1087][530,1111]",
-      "class": "android.widget.TextView",
-      "subtree": "示例回答：密钥存于本机加密库，不发送到其它地方。"
     },
     {
       "text": "示例模型甲",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,657][150,681]",
+      "bounds": "[50,906][150,930]",
       "class": "android.widget.TextView",
       "subtree": "示例模型甲"
     },
@@ -367,7 +455,7 @@
       "text": "输入消息",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,1178][142,1214]",
+      "bounds": "[50,1212][142,1248]",
       "class": "android.widget.TextView",
       "subtree": "输入消息"
     },
@@ -380,20 +468,28 @@
       "subtree": "返回"
     },
     {
+      "text": "返回上级",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,1474][494,1505]",
+      "class": "android.widget.TextView",
+      "subtree": "返回上级"
+    },
+    {
       "text": "这个应用能完全离线用吗",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,768][270,792]",
+      "bounds": "[50,1017][270,1041]",
       "class": "android.widget.TextView",
       "subtree": "这个应用能完全离线用吗"
     },
     {
-      "text": "那密钥就留在设备上。",
+      "text": "重命名会话",
       "content-desc": "",
       "clickable": false,
-      "bounds": "[50,983][250,1007]",
+      "bounds": "[395,708][505,733]",
       "class": "android.widget.TextView",
-      "subtree": "那密钥就留在设备上。"
+      "subtree": "重命名会话"
     }
   ]
 }

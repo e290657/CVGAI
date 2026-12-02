@@ -9,6 +9,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -47,6 +48,8 @@ fun ConvergeApp() {
     val navController = rememberNavController()
     val dark = state.darkTheme ?: isSystemInDarkTheme()
     val density = LocalDensity.current
+
+    LaunchedEffect(Unit) { state.loadFromDisk() }
 
     fun applyLanguage(tag: String?) {
         state.languageTag = tag
@@ -100,7 +103,10 @@ fun ConvergeApp() {
                         DebateSetupScreen(
                             state = state,
                             onBack = { navController.popBackStack() },
-                            onStart = { navController.navigate(Routes.DEBATE_RUN) }
+                            onStart = {
+                                state.startRealDebate()
+                                navController.navigate(Routes.DEBATE_RUN)
+                            }
                         )
                     }
                     composable(Routes.DEBATE_RUN) {
@@ -130,7 +136,7 @@ fun ConvergeApp() {
                                 AppPrefs.setFontScale(context, it)
                             },
                             onClearData = {
-                                state.messages.clear()
+                                state.sessions.forEach { it.messages.clear() }
                                 state.dataCleared = true
                             }
                         )

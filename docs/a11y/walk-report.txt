@@ -1,10 +1,13 @@
 01_onboarding: clickable=3 texts=10 no_label=0 small=0 -> PASS
 02_workbench: clickable=9 texts=21 no_label=0 small=0 -> PASS
-03_providers: clickable=4 texts=19 no_label=0 small=0 -> PASS
-04_debate_setup: clickable=8 texts=16 no_label=0 small=0 -> PASS
-05_debate_run: clickable=3 texts=21 no_label=0 small=0 -> PASS
-06_report: clickable=3 texts=14 no_label=0 small=0 -> PASS
-07_compare: clickable=1 texts=20 no_label=0 small=0 -> PASS
+03_providers: clickable=10 texts=27 no_label=0 small=0 -> PASS
+03b_provider_dialog: clickable=5 texts=6 no_label=0 small=0 -> PASS
+04_debate_setup: clickable=9 texts=17 no_label=0 small=0 -> PASS
+05_debate_run: clickable=5 texts=20 no_label=0 small=0 -> PASS
+06_report: clickable=4 texts=21 no_label=0 small=0 -> PASS
+07_compare: clickable=1 texts=31 no_label=0 small=0 -> PASS
+07b_compare_exported: clickable=1 texts=32 no_label=0 small=0 -> PASS
 08_settings: clickable=9 texts=22 no_label=0 small=0 -> PASS
-09_workspace: clickable=3 texts=26 no_label=0 small=0 -> PASS
+08b_settings_largest: clickable=8 texts=18 no_label=0 small=0 -> PASS
+09_workspace: clickable=8 texts=22 no_label=0 small=0 -> PASS
 RESULT PASS

@@ -84,8 +84,8 @@ def find_text(root, target):
     return None
 
 
-def tap_text(serial, target, attempts=3):
-    for _ in range(attempts):
+def tap_text(serial, target, attempts=8):
+    for attempt in range(attempts):
         root = dump_tree(serial)
         node = find_text(root, target)
         if node is not None:
@@ -96,6 +96,11 @@ def tap_text(serial, target, attempts=3):
                 shell(serial, "shell", "input", "tap", str(x), str(y))
                 time.sleep(1.2)
                 return
+        # 页面可能滚动位置不对：交替上下滚动后再找，消除偶发"未找到"失败。
+        if attempt % 2 == 0:
+            shell(serial, "shell", "input", "swipe", "450", "850", "450", "250", "300")
+        else:
+            shell(serial, "shell", "input", "swipe", "450", "250", "450", "850", "300")
         time.sleep(0.8)
     raise SystemExit("未找到可点按文本: " + target)
 

@@ -23,6 +23,22 @@ keystore.properties
 # 日志与临时
 *.log
 DOWNLOAD/
+__pycache__/
+*.pyc
+
+# 无障碍巡检临时产物（下划线前缀的调试 dump）；正式证据是 01_…11_ 编号文件
+docs/a11y/_*.xml
+!docs/a11y/_lang.xml
+!docs/a11y/_tmp.xml
+tools/**/_tmp.xml
+tools/**/OUT_DIR/
+
+# 第三方读屏/TTS APK（体积大且有分发许可问题，只留项目内脚本引用路径）
+tools/mumu/apks/*.apk
+
+# 发言验证的带时间戳日志（临时产物；结论写进 docs 与变更记录即可）
+docs/talkback/*.txt
+docs/talkback/_tmp.xml
 
 # 本地工具解压（Gradle 发行包，130MB，禁入库）
 06_代码库/tools/

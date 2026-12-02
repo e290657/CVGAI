@@ -1,9 +1,12 @@
 # CVGAI · AI 极简入口
 ROOT=E:\youxi\CVGAI
-READ: AGENTS.md -> 00_总索引\总索引.md -> 03_开发计划\03_当前任务清单.md
+READ: working.md（开工交接唯一入口）-> AGENTS.md -> 00_总索引\总索引.md -> 03_开发计划\03_当前任务清单.md
 TOOLS: 05_工具索引\01_工具总索引.md（实测路径，禁重复安装）
 RULES: 04_规范\（文档/代码/命名/无障碍/Compose语义/依赖许可/安全）
-STACK: Kotlin+Compose+M3+Navigation+Coroutines+Flow+ViewModel+Hilt+Room+DataStore+Retrofit/OkHttp+WorkManager+Keystore+kotlinx.serialization
-BUILD: 06_代码库\converge-mvp；gradlew.bat assembleDebug；JDK17=E:\androidsdk\jdk-17.0.20.1+1
-EMU: MuMu12 E:\B\MuMu；TalkBack 必开；热编译=E:\b\apk-hotbuild + 06_代码库\hotbuild\config.json
-HARD: 密钥只记路径 E:\UZML\WYZV.MD；禁 TGS 进 UI；未实测禁写通过；M0 验收前禁进 M1
+STACK: Kotlin+Compose+M3+Navigation+Coroutines+Flow+Room+DataStore+Keystore
+BUILD: code\converge-mvp；gradlew.bat assembleDebug / assembleRelease；JDK17 必设 JAVA_HOME=E:\androidsdk\jdk-17.0.20.1+1（系统默认 java 缺 java.management 会报 daemon disappeared）
+EMU: MuMu vm2 CVGAI-Test，adb 动态读（当前 127.0.0.1:16448）；禁动 vm0/vm3/vm4；读屏用天坦 com.bjbyhd.screenreader_huawei（服务名带 _huawei）+ TTS com.android.appletts；重启用 shutdown+launch，禁 restart（触发 VERR_NEED_NO_ADMIN_ERROR）
+TEST: JVM 单测 + 仪器测 23 项 + tools\a11y\walk.py + tools\a11y\snapshot.py --check + tools\talkback\verify_voice.py
+AGENT: 派工 E:\py\python.exe E:\uzml\自动化队列\queue.py add --worker qoder|codex|opencode；同一文件同一时间只允许一个执行者
+HARD: 密钥只记路径 E:\UZML\WYZV.MD；禁 TGS 进 UI；未实测禁写通过；禁擅自公开 GitHub
+A11Y: 输入框禁 singleLine=true（回车变换行）；按钮禁 enabled=false（读屏 tab 跳过）；contentDescription 带上已输入内容；弹窗关闭焦点回来源

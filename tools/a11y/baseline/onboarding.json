@@ -1,7 +1,7 @@
 {
   "page": "onboarding",
   "serial": "127.0.0.1:16448",
-  "node_count": 30,
+  "node_count": 31,
   "nodes": [
     {
       "text": "",
@@ -9,7 +9,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -17,7 +17,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -25,7 +25,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.view.View",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -33,7 +33,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.FrameLayout",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -41,7 +41,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.FrameLayout",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -49,7 +49,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.LinearLayout",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -57,7 +57,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "android.widget.ScrollView",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -65,7 +65,7 @@
       "clickable": false,
       "bounds": "[0,0][900,1600]",
       "class": "androidx.compose.ui.platform.ComposeView",
-      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用 开始使用"
     },
     {
       "text": "",
@@ -159,6 +159,14 @@
       "text": "",
       "content-desc": "",
       "clickable": true,
+      "bounds": "[28,610][872,676]",
+      "class": "android.view.View",
+      "subtree": "开始使用 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "开始使用",
+      "clickable": false,
       "bounds": "[28,610][872,676]",
       "class": "android.view.View",
       "subtree": "开始使用"

@@ -63,6 +63,12 @@ def subtree_label(node):
 
 def audit(root, dpi):
     min_px = int(48 * dpi / 160)
+    screen_h = 0
+    for first in root.iter("node"):
+        nums = [int(v) for v in re.findall(r"-?\d+", first.get("bounds", ""))]
+        if len(nums) == 4:
+            screen_h = nums[3]
+            break
     clickable = 0
     no_label = []
     small = []
@@ -78,7 +84,9 @@ def audit(root, dpi):
             if not label:
                 no_label.append(node.get("class", "?"))
             w, h = bounds(node)
-            if w < min_px or h < min_px:
+            nums = [int(v) for v in re.findall(r"-?\d+", node.get("bounds", ""))]
+            clipped = len(nums) == 4 and (nums[1] <= 0 or nums[3] >= screen_h)
+            if not clipped and (w < min_px or h < min_px):
                 small.append(f"{node.get('class','?')} {w}x{h}px < {min_px}px ({label})")
     return {
         "clickable": clickable,

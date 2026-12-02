@@ -210,6 +210,9 @@
     <string name="provider_disable">Disable service</string>
     <string name="provider_base_label">Endpoint</string>
     <string name="chat_streaming">Generating sample reply</string>
+    <string name="chat_streaming_real">Generating reply</string>
+    <string name="chat_real_done">Reply complete</string>
+    <string name="chat_error_empty">No reply received, please try again</string>
     <string name="chat_stopped">Stopped</string>
     <string name="chat_empty_hint">Type something first</string>
     <string name="debate_next_round">Next round</string>

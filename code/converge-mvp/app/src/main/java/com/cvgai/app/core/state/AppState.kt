@@ -15,6 +15,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.launch
 import com.cvgai.app.core.debate.DebateEngine
 import com.cvgai.app.core.debate.DebateMessage
@@ -23,6 +24,8 @@ import com.cvgai.app.core.debate.DebateSender
 import com.cvgai.app.core.debate.IndependentReport
 import com.cvgai.app.core.provider.ChatMessageRequest
 import com.cvgai.app.core.provider.ChatRequest
+import com.cvgai.app.core.provider.ProviderError
+import com.cvgai.app.core.provider.ProviderErrorNormalizer
 import com.cvgai.app.data.mock.CompareGroup
 import com.cvgai.app.data.mock.CompareItem
 import com.cvgai.app.data.mock.DebateRules
@@ -44,6 +47,7 @@ class AppState(context: Context) {
     private val appContext: Context = context.applicationContext
     private val repository = LocalRepository(context)
     private val ioScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val chatAdapter = OpenAiCompatibleAdapter()
 
     fun close() { ioScope.cancel() }
 
@@ -57,7 +61,7 @@ class AppState(context: Context) {
             sessions.clear()
             storedSessions.forEach { entity ->
                 val messages = repository.loadMessages(entity.id).map {
-                    ChatMessage(it.seq, it.role == "USER", it.content)
+                    ChatMessage(it.seq, it.role == "USER", it.content, sample = it.status == "SAMPLE")
                 }.toMutableList()
                 sessions.add(SessionItem(entity.id, entity.title, appContext.getString(R.string.mock_session_1_time), messages))
             }
@@ -108,7 +112,103 @@ class AppState(context: Context) {
 
     fun addRealReply(text: String) {
         messageSeq += 1
-        currentSession.messages.add(ChatMessage(messageSeq, false, text))
+        val message = ChatMessage(messageSeq, false, text)
+        currentSession.messages.add(message)
+        val sessionId = currentSessionId
+        val seq = currentSession.messages.size
+        ioScope.launch { repository.saveMessage(sessionId, message, seq) }
+    }
+
+    fun activeChatProvider(): ProviderItem? = providers.firstOrNull {
+        it.status != ProviderStatus.DISABLED && it.baseUrl.isNotBlank() && hasApiKey(it.id)
+    }
+
+    /** 主入口：有可用密钥走真实流式 Provider，否则回退 mock 并由界面标注测试数据。 */
+    fun sendMessage(text: String): Boolean {
+        val trimmed = text.trim()
+        if (trimmed.isEmpty()) return false
+        val provider = activeChatProvider()
+        if (provider == null) {
+            usingMock = true
+            return sendMockMessage(trimmed)
+        }
+        usingMock = false
+
+        messageSeq += 1
+        val userMessage = ChatMessage(messageSeq, true, trimmed)
+        currentSession.messages.add(userMessage)
+        val sessionId = currentSessionId
+        val userSeq = currentSession.messages.size
+        draft = ""
+        ioScope.launch { repository.saveMessage(sessionId, userMessage, userSeq) }
+
+        // 构造上下文时剔除样本消息：Mock 种子与 Mock 回退回复只是界面演示，
+        // 当成真实历史发给 Provider 会污染模型上下文，也会让用户误以为模型答过这些话。
+        val history = currentSession.messages
+            .filterNot { it.sample }
+            .map { ChatMessageRequest(if (it.fromUser) "user" else "assistant", it.text) }
+        val requestId = UUID.randomUUID().toString()
+        val request = ChatRequest(provider.model, history, requestId)
+        activeRequestId = requestId
+
+        messageSeq += 1
+        val replyId = messageSeq
+        currentSession.messages.add(ChatMessage(replyId, false, ""))
+        streaming = true
+        statusLine = appContext.getString(R.string.chat_streaming_real)
+
+        ioScope.launch {
+            val sb = StringBuilder()
+            var error: String? = null
+            try {
+                val key = withApiKey(provider.id) { chars -> chars.concatToString() }.orEmpty()
+                chatAdapter.stream(request, provider.baseUrl, key).collect { chunk ->
+                    if (activeRequestId != requestId) return@collect
+                    if (chunk.done || chunk.text.isEmpty()) return@collect
+                    sb.append(chunk.text)
+                    updateChatMessage(sessionId, replyId, sb.toString())
+                }
+            } catch (throwable: Throwable) {
+                // UI 只显示归一短句；原始栈留在 logcat 便于排查（异常里不含 Key）。
+                android.util.Log.w("ConvergeChat", "provider stream failed", throwable)
+                error = (throwable as? ProviderError)?.message
+                    ?: ProviderErrorNormalizer.fromException(throwable).message
+            } finally {
+                val session = sessions.firstOrNull { it.id == sessionId }
+                if (sb.isEmpty()) {
+                    removeChatMessage(sessionId, replyId)
+                } else if (session != null) {
+                    val reply = session.messages.firstOrNull { it.id == replyId }
+                    if (reply != null) repository.saveMessage(sessionId, reply, session.messages.size)
+                }
+                if (activeRequestId == requestId) {
+                    activeRequestId = null
+                    streaming = false
+                    statusLine = error ?: if (sb.isEmpty()) {
+                        appContext.getString(R.string.chat_error_empty)
+                    } else {
+                        appContext.getString(R.string.chat_real_done)
+                    }
+                }
+            }
+        }
+        return true
+    }
+
+    private fun updateChatMessage(sessionId: String, messageId: Int, text: String) {
+        val index = sessions.indexOfFirst { it.id == sessionId }
+        if (index < 0) return
+        val session = sessions[index]
+        sessions[index] = session.copy(
+            messages = session.messages.map { if (it.id == messageId) it.copy(text = text) else it }.toMutableList()
+        )
+    }
+
+    private fun removeChatMessage(sessionId: String, messageId: Int) {
+        val index = sessions.indexOfFirst { it.id == sessionId }
+        if (index < 0) return
+        val session = sessions[index]
+        sessions[index] = session.copy(messages = session.messages.filter { it.id != messageId }.toMutableList())
     }
 
     fun addUserMessage(text: String): Boolean {
@@ -136,6 +236,8 @@ class AppState(context: Context) {
     var draft: String by mutableStateOf("")
     var statusLine: String by mutableStateOf("")
     var streaming: Boolean by mutableStateOf(false)
+    var usingMock: Boolean by mutableStateOf(true)
+    private var activeRequestId: String? = null
 
     val providers: MutableList<ProviderItem> = mutableStateListOf<ProviderItem>().apply {
         addAll(MockRepository.providers(context))
@@ -222,7 +324,8 @@ class AppState(context: Context) {
         val trimmed = text.trim()
         if (trimmed.isEmpty()) return false
         messageSeq += 1
-        currentSession.messages.add(ChatMessage(messageSeq, true, trimmed))
+        // Mock 模式下产生的对话同样是样本：用户真实发送时不得把它当历史。
+        currentSession.messages.add(ChatMessage(messageSeq, true, trimmed, sample = true))
         statusLine = appContext.getString(R.string.chat_streaming)
         streaming = true
         draft = ""
@@ -235,7 +338,7 @@ class AppState(context: Context) {
         if (!streaming) return
         messageSeq += 1
         currentSession.messages.add(
-            ChatMessage(messageSeq, false, MockRepository.reply(appContext))
+            ChatMessage(messageSeq, false, MockRepository.reply(appContext), sample = true)
         )
         streaming = false
         statusLine = ""
@@ -244,6 +347,8 @@ class AppState(context: Context) {
     }
 
     fun stopStreaming() {
+        activeRequestId?.let { chatAdapter.cancel(it) }
+        activeRequestId = null
         streaming = false
         statusLine = appContext.getString(R.string.chat_stopped)
     }

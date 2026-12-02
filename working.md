@@ -1,15 +1,17 @@
 # 工作交接 · CVGAI（Converge AI）
 
 > 本文件 = **本项目开工/交接唯一入口**。新会话先读本页，再按需跳项目内文档。
-> 最后更新：2026-12-02 20:10　阶段：**M0–M8 全部完成**，当前处于听测收尾与发布准备。
+> 最后更新：2026-12-02 21:36　阶段：**M0–M8 全部完成 + 主对话真实后端链路补齐**，回归全绿、release APK 已重建，待提交。
 
 ## 0 一句话现状
 
 CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过自动回归：**九页 UI、双语、主题字号、无障碍组件、本地持久化（Room+DataStore+Keystore）、真实 Provider 调用、多模型讨论与独立报告、外部 Bridge 接入、签名 release APK**。用户已真人听测通过无障碍与朗读、输入框回车发送。
 
+2026-12-02 晚补齐**主对话真实后端链路**（原主对话走 mock 假数据）：有 Key 走真实 SSE 流式 + 多轮上下文 + 回复落库；无 Key 回退 mock 并标注测试数据；取消真断连；错误归一不泄 Key。新增 `RealChatFlowTest` 7 项。回归全绿：仪器测 30/30、九页巡检 PASS、语义快照 9 页 PASS、发声 PASS；release APK 已重建（10.3MB，v2 签名有效）。
+
 需求原文 `E:\YOUXI\CVGAI\1.MD`（禁改）。
 
-**当前没有开发中的阶段任务**。待做的是风影拍板的三件事（见第 7 节）。
+**当前没有开发中的阶段任务**。待做的是风影拍板的三件事（见第 7 节）与本地提交。
 
 ## 1 开工五条命令
 
@@ -75,7 +77,8 @@ CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过
 | 项 | 命令 |
 |---|---|
 | JVM 单测 | `gradlew.bat :app:testDebugUnitTest` |
-| 仪器测（23 项） | `adb -s 127.0.0.1:16448 shell am instrument -w com.cvgai.app.test/androidx.test.runner.AndroidJUnitRunner` |
+| 仪器测（30 项）推荐 | `E:\py\python.exe tools\a11y\run_instrumented.py --serial 127.0.0.1:16448`（自动停/恢复读屏，避"Process crashed"误报） |
+| 仪器测（原始命令） | `adb -s 127.0.0.1:16448 shell am instrument -w com.cvgai.app.test/androidx.test.runner.AndroidJUnitRunner`（读屏前台时易假崩） |
 | 九页无障碍巡检 | `E:\py\python.exe tools\a11y\walk.py --serial 127.0.0.1:16448` |
 | 语义快照 diff | `E:\py\python.exe tools\a11y\snapshot.py --check --serial 127.0.0.1:16448` |
 | 真实发声验证 | `E:\py\python.exe tools\talkback\verify_voice.py --serial 127.0.0.1:16448` |
@@ -87,6 +90,7 @@ CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过
 - `uiautomator dump` 在读屏运行时经常返回空。调试时先 `adb shell am force-stop com.bjbyhd.screenreader_huawei`，测完用 `settings put secure enabled_accessibility_services <服务全名>` + `accessibility_enabled 1` 恢复。
 - `snapshot.py` / `walk.py` 的 `tap_text` 已加滚动查找，但连续跑仍可能偶发"未找到"，单独重跑即可。
 - `snapshot.py` 里的 `adb shell cat /sdcard/w.xml` 必须整体加引号，否则 Git Bash 会把路径转成本地路径而报错。
+- **读屏抢语义树**：天坦读屏前台时跑仪器测，会与 Compose 抢语义树焦点，am instrument 报"Process crashed"或"signal 9 Killed"（测试本身 30/30 全过）。用 `tools\a11y\run_instrumented.py` 跑，它自动停读屏→测→恢复。分类单跑也会因读屏状态不同而偶发假崩。
 
 ## 7 需要风影拍板（不阻塞）
 
@@ -131,3 +135,8 @@ CVGAI（开源多 AI 协作 Android 平台）M0–M8 全部开发完成并通过
 | 2026-12-02 | 用户听测反馈"回车变换行、tab 切不到发送按钮"，定位两个 Compose 根因并修复 | 端到端实测：回车发送恰好 1 条、空输入播报提示、弹窗焦点回退 |
 | 2026-12-02 | Codex 专项复审输入框无障碍（P1 3 项已全部落实） | 报告 `06_代码库\复审-输入框无障碍-20261202.md` |
 | 2026-12-02 | 用户复测通过 | 输入框回车与发送按钮均可用 |
+| 2026-12-02 晚 | 三路派工补主对话真实后端：Qoder 改主链路、OpenCode 强化 mock server、Codex/OpenCode 复审补测 | 队列 45/46 done，47 failed 但产品修复落地，48 cancelled |
+| 2026-12-02 晚 | 主对话从 `sendMockMessage` 假数据改真实 Provider：有 Key 走 SSE 流式、多轮上下文、回复落库；无 Key 回退 mock 标注 | `AppState.kt`/`WorkspaceScreen.kt`/双语文案 |
+| 2026-12-02 晚 | Codex 审计发现并修 3 真缺陷：mock 种子泄漏进真实上下文、取消不真断连、错误归一泄 Key 风险 | `AppState` 过滤 `sample` + `MockData` 标记 + `Adapter` 断连表 + 错误归一 |
+| 2026-12-02 晚 | 新增 `RealChatFlowTest` 7 项 + `tools\a11y\run_instrumented.py`（停读屏跑测避假崩） | 7/7 PASS |
+| 2026-12-02 晚 | 全量回归：仪器测 30/30、九页巡检 11 页 PASS、语义快照 9 页 PASS、发声 PASS；release APK 重建 | BUILD SUCCESSFUL，v2 签名有效 |

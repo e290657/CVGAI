@@ -24,7 +24,9 @@ data class SessionItem(
 data class ChatMessage(
     val id: Int,
     val fromUser: Boolean,
-    val text: String
+    val text: String,
+    // 样本消息（Mock 种子与 Mock 回退回复）：只用于界面演示，不得当作真实历史发给 Provider。
+    val sample: Boolean = false
 )
 
 data class DebateTurn(
@@ -62,8 +64,8 @@ object MockRepository {
             context.getString(R.string.mock_session_1_title),
             context.getString(R.string.mock_session_1_time),
             mutableListOf(
-                ChatMessage(1, true, context.getString(R.string.mock_message_user_1)),
-                ChatMessage(2, false, context.getString(R.string.mock_message_ai_1))
+                ChatMessage(1, true, context.getString(R.string.mock_message_user_1), sample = true),
+                ChatMessage(2, false, context.getString(R.string.mock_message_ai_1), sample = true)
             )
         ),
         SessionItem(
@@ -71,8 +73,8 @@ object MockRepository {
             context.getString(R.string.mock_session_2_title),
             context.getString(R.string.mock_session_2_time),
             mutableListOf(
-                ChatMessage(3, true, context.getString(R.string.mock_message_user_2)),
-                ChatMessage(4, false, context.getString(R.string.mock_message_ai_2))
+                ChatMessage(3, true, context.getString(R.string.mock_message_user_2), sample = true),
+                ChatMessage(4, false, context.getString(R.string.mock_message_ai_2), sample = true)
             )
         ),
         SessionItem(

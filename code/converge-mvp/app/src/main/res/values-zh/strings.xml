@@ -210,6 +210,9 @@
     <string name="provider_disable">停用服务</string>
     <string name="provider_base_label">接口地址</string>
     <string name="chat_streaming">正在生成示例回复</string>
+    <string name="chat_streaming_real">正在生成回复</string>
+    <string name="chat_real_done">回复完成</string>
+    <string name="chat_error_empty">未收到回复，请重试</string>
     <string name="chat_stopped">已停止</string>
     <string name="chat_empty_hint">请先输入内容</string>
     <string name="debate_next_round">下一轮</string>

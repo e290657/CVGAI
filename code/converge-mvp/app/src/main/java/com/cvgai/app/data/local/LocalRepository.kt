@@ -102,6 +102,8 @@ class LocalRepository(context: Context) {
         sessionId = sessionId,
         seq = seq,
         role = if (fromUser) "USER" else "PROVIDER",
-        content = text
+        content = text,
+        // 样本消息落库时保留标记，重启恢复后仍不得当作真实历史。
+        status = if (sample) "SAMPLE" else "READY"
     )
 }

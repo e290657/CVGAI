@@ -36,12 +36,8 @@ import com.cvgai.app.core.a11y.PageScaffold
 import com.cvgai.app.core.a11y.SectionHeader
 import com.cvgai.app.core.a11y.TestTags
 import com.cvgai.app.core.state.AppState
-import com.cvgai.app.core.provider.ChatMessageRequest
-import com.cvgai.app.core.provider.ChatRequest
-import com.cvgai.app.data.provider.OpenAiCompatibleAdapter
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
-import java.util.UUID
 
 @Composable
 fun WorkspaceScreen(
@@ -51,8 +47,6 @@ fun WorkspaceScreen(
     var dialog by remember { mutableIntStateOf(0) }
     var input by remember { mutableStateOf("") }
     val scope = rememberCoroutineScope()
-    val adapter = remember { OpenAiCompatibleAdapter() }
-    val realProvider = state.providers.firstOrNull { state.hasApiKey(it.id) }
     // 弹窗关闭后焦点回来源按钮，读屏用户不必从页首重新 Tab。
     val newSessionFocus = remember { FocusRequester() }
     val renameFocus = remember { FocusRequester() }
@@ -63,7 +57,8 @@ fun WorkspaceScreen(
     val inputA11y = stringResource(R.string.workspace_input_a11y)
 
     LaunchedEffect(state.streaming) {
-        if (state.streaming) {
+        // 只有 mock 回退才由 UI 定时收尾；真实流由 Provider 的 done/异常/取消自行结束。
+        if (state.streaming && state.usingMock) {
             delay(1000)
             state.finishMockReply()
         }
@@ -135,7 +130,7 @@ fun WorkspaceScreen(
                 return false
             }
             state.draft = ""
-            state.sendMockMessage(value)
+            state.sendMessage(value)
             return true
         }
 
@@ -183,53 +178,22 @@ fun WorkspaceScreen(
             onClick = { submitDraft() }
         )
         if (state.streaming) {
-            LiveStatus(stringResource(R.string.chat_streaming))
+            LiveStatus(
+                stringResource(
+                    if (state.usingMock) R.string.chat_streaming else R.string.chat_streaming_real
+                )
+            )
             ActionButton(textRes = R.string.workspace_stop, onClick = { state.stopStreaming() })
         }
 
-        val errorText = stringResource(R.string.workspace_real_error)
-        val replyText = stringResource(R.string.workspace_real_reply)
-        if (realProvider != null) {
-            ActionButton(
-                textRes = R.string.workspace_real_send,
-                onClick = {
-                    val value = state.draft.trim()
-                    if (state.streaming) {
-                        state.statusLine = busyText
-                        return@ActionButton
-                    }
-                    if (value.isEmpty()) {
-                        state.statusLine = needInputText
-                        return@ActionButton
-                    }
-                    if (!state.addUserMessage(value)) return@ActionButton
-                    scope.launch {
-                        val request = ChatRequest(
-                            model = realProvider.model,
-                            messages = listOf(ChatMessageRequest("user", value)),
-                            requestId = UUID.randomUUID().toString()
-                        )
-                        val result = state.withApiKey(realProvider.id) { key ->
-                            adapter.send(request, realProvider.baseUrl, key.concatToString())
-                        }
-                        val reply = result?.getOrNull()?.text
-                        if (reply.isNullOrEmpty()) {
-                            state.statusLine = errorText.format(result?.exceptionOrNull()?.message.orEmpty())
-                        } else {
-                            state.addRealReply(reply)
-                            state.statusLine = replyText.format(reply)
-                        }
-                    }
-                }
-            )
-        } else {
+        if (state.activeChatProvider() == null) {
             LiveStatus(stringResource(R.string.workspace_no_key))
         }
         if (!state.streaming && state.statusLine.isNotBlank()) {
             LiveStatus(state.statusLine)
         }
 
-        MockBadge()
+        if (state.usingMock) MockBadge()
     }
 
     // 统一关闭弹窗并把焦点还给触发该弹窗的按钮。

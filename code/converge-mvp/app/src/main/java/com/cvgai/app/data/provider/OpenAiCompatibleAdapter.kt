@@ -13,6 +13,7 @@ import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.BufferedReader
+import java.io.IOException
 import java.io.InputStreamReader
 import java.net.HttpURLConnection
 import java.net.URL
@@ -25,8 +26,17 @@ class OpenAiCompatibleAdapter {
 
     private val cancelled = ConcurrentHashMap<String, AtomicBoolean>()
 
+    // 在途连接：取消时必须真正断开，否则读流会一直阻塞到 readTimeout。
+    private val activeConnections = ConcurrentHashMap<String, HttpURLConnection>()
+
+    // 已请求取消的 ID：处理"取消早于连接建立"的竞态，
+    // 否则 cancel 先于建连时，本次建立的连接会漏掉这次取消。
+    private val cancelRequested = ConcurrentHashMap.newKeySet<String>()
+
     fun cancel(requestId: String) {
+        cancelRequested.add(requestId)
         cancelled[requestId]?.set(true)
+        activeConnections[requestId]?.disconnect()
     }
 
     suspend fun validate(baseUrl: String, apiKey: String): Result<Boolean> = withContext(Dispatchers.IO) {
@@ -93,6 +103,12 @@ class OpenAiCompatibleAdapter {
                 })
                 .toString()
             val connection = open("$baseUrl/chat/completions", apiKey, "POST", payload, true, timeoutMs)
+            activeConnections[request.requestId] = connection
+            // 取消若早于本次建连，此刻补断一次，避免连接空跑到超时。
+            if (cancelRequested.contains(request.requestId)) {
+                connection.disconnect()
+                throw IOException("request cancelled")
+            }
             try {
                 val code = connection.responseCode
                 if (code !in 200..299) throw HttpException(code)
@@ -116,11 +132,13 @@ class OpenAiCompatibleAdapter {
                 }
             } finally {
                 connection.disconnect()
+                activeConnections.remove(request.requestId)
             }
         } catch (throwable: Throwable) {
             close(normalize(throwable))
         }
         cancelled.remove(request.requestId)
+        cancelRequested.remove(request.requestId)
         close()
     }
 

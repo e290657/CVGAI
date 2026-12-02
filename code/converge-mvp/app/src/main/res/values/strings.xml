@@ -115,6 +115,10 @@
     <string name="settings_data_cleared">Sample data cleared</string>
     <string name="settings_privacy_title">Privacy</string>
     <string name="settings_privacy_body">No account required, no telemetry, no default upload. Keys stay local.</string>
+    <string name="settings_vpn_title">Network and proxy</string>
+    <string name="settings_vpn_show">Show VPN split-routing guide</string>
+    <string name="settings_vpn_hide">Hide VPN split-routing guide</string>
+    <string name="settings_vpn_body">The app connects directly to the endpoint you enter and never bundles a proxy. When a VPN is on, split routing by domain reduces latency and network errors.\nProxy: overseas model APIs such as openai.com, anthropic.com, openrouter.ai, generativelanguage.googleapis.com.\nDirect: China model APIs such as api.deepseek.com, tokenhub.tencentmaas.com, api-inference.modelscope.cn, developer.amd.com.cn.\nWebsites and model APIs are separate: proxy the sites you need, keep model APIs on the rules above.\nIn v2rayNG: Settings → Routing → Custom rules, add domains to Proxy and Direct, save, reconnect the VPN, then test the connection here.</string>
     <string name="settings_about_title">About</string>
     <string name="settings_about_body">Converge AI, open source multi model workspace.</string>
     <string name="settings_version_value">Version 0.2.0-m1</string>

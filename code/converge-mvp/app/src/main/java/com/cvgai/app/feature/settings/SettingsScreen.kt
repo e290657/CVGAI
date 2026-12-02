@@ -1,6 +1,10 @@
 package com.cvgai.app.feature.settings
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
 import com.cvgai.app.R
 import com.cvgai.app.core.a11y.ActionButton
@@ -99,6 +103,20 @@ fun SettingsScreen(
             titleRes = R.string.settings_privacy_title,
             bodyRes = R.string.settings_privacy_body
         )
+
+        // 只给帮助文本，不在应用内接管代理；用户按说明在 v2rayNG 等工具里自行分流。
+        var vpnHelpExpanded by remember { mutableStateOf(false) }
+        SectionHeader(R.string.settings_vpn_title)
+        ActionButton(
+            textRes = if (vpnHelpExpanded) R.string.settings_vpn_hide else R.string.settings_vpn_show,
+            onClick = { vpnHelpExpanded = !vpnHelpExpanded }
+        )
+        if (vpnHelpExpanded) {
+            StatePanel(
+                titleRes = R.string.settings_vpn_title,
+                bodyRes = R.string.settings_vpn_body
+            )
+        }
 
         SectionHeader(R.string.settings_about_title)
         InfoRow(

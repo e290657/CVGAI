@@ -115,6 +115,10 @@
     <string name="settings_data_cleared">测试数据已清空</string>
     <string name="settings_privacy_title">隐私</string>
     <string name="settings_privacy_body">不强制账号，默认无遥测，默认不上传；密钥只留本机。</string>
+    <string name="settings_vpn_title">网络与代理</string>
+    <string name="settings_vpn_show">查看 VPN 分流说明</string>
+    <string name="settings_vpn_hide">收起 VPN 分流说明</string>
+    <string name="settings_vpn_body">应用只直连你填写的接口地址，不内置代理。手机开 VPN 时建议按域名分流，可减少延迟和“网络不可用”。\n需要代理：国外模型接口，如 openai.com、anthropic.com、openrouter.ai、generativelanguage.googleapis.com。\n无需代理：国内模型接口，如 api.deepseek.com、tokenhub.tencentmaas.com、api-inference.modelscope.cn、developer.amd.com.cn。\n网页与模型分开：常访问的网站按需代理，模型接口按上面两类设置。\n以 v2rayNG 为例：设置 → 路由设置 → 自定义规则，把域名分别加入“代理”和“直连”，保存后重连 VPN，再回本页测试连接。</string>
     <string name="settings_about_title">关于</string>
     <string name="settings_about_body">Converge AI，开源多模型协作平台。</string>
     <string name="settings_version_value">版本 0.2.0-m1</string>

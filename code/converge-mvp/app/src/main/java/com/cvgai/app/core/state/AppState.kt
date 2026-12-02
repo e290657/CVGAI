@@ -184,10 +184,11 @@ class AppState(context: Context) {
                 if (activeRequestId == requestId) {
                     activeRequestId = null
                     streaming = false
-                    statusLine = error ?: if (sb.isEmpty()) {
-                        appContext.getString(R.string.chat_error_empty)
-                    } else {
-                        appContext.getString(R.string.chat_real_done)
+                    // 已收到正文即视为成功：收尾阶段的断流/尾帧异常只记日志，不覆盖成功状态。
+                    statusLine = when {
+                        sb.isNotEmpty() -> appContext.getString(R.string.chat_real_done)
+                        error != null -> error
+                        else -> appContext.getString(R.string.chat_error_empty)
                     }
                 }
             }

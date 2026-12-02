@@ -38,6 +38,7 @@
 - 产物：签名 release APK `code\converge-mvp\app\build\outputs\apk\release\app-release.apk`（1.0.0，已通过 apksigner 验证）。
 - 自测：JVM 单测 21 项、仪器测 14 项、九页语义巡检、语义快照 9 页 443 节点，全部自动执行通过。
 - 文档：`docs\安装说明.md`、`docs\TalkBack使用说明.md`、`docs\开发者接入说明.md`、`docs\许可证审查报告.md`、`docs\安全审查报告.md`；许可证 `LICENSE`（Apache-2.0）。
-- 未完成/限制：TalkBack 实际发声（模拟器缺 TTS）、真人听测、真机回归；GitHub 公开仓库默认不创建，需用户确认。
+- 真机与仓库：NO2（Android 10）九页流程已跑通两轮，腾讯真实回复 `OK`，流式收尾误报已修复；公开仓库已推送至 `https://github.com/e290657/CVGAI`。
+- 当前限制：其余真机与真机软键盘回车尚未覆盖；VPN 分流需用户在 v2rayNG 等工具内按设置页帮助自行配置。
 - 缺工具与外派规格见 `05_工具索引\06_外部工具缺口与代办.md`。
 - 协同派工规程见 `00_总索引\协同工作.md`；下一步见 `03_开发计划\03_当前任务清单.md`。

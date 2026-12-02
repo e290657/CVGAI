@@ -92,6 +92,8 @@ class OpenAiCompatibleAdapter {
         timeoutMs: Int = 15_000
     ): Flow<ChatChunk> = callbackFlow {
         val flag = AtomicBoolean(false)
+        // 是否已收到正文：收尾阶段的断流或非标准尾帧不应把成功结果判为失败。
+        var received = false
         cancelled[request.requestId] = flag
         try {
             requireKey(apiKey)
@@ -118,16 +120,17 @@ class OpenAiCompatibleAdapter {
                         if (flag.get()) break
                         if (!line.startsWith("data:")) continue
                         val data = line.removePrefix("data:").trim()
+                        // 心跳或空帧：跳过，不能当成 JSON 解析。
+                        if (data.isEmpty()) continue
                         if (data == "[DONE]") {
                             trySend(ChatChunk("", true))
                             break
                         }
-                        val delta = JSONObject(data)
-                            .getJSONArray("choices")
-                            .getJSONObject(0)
-                            .optJSONObject("delta")
-                            ?.optString("content", "")
-                        if (!delta.isNullOrEmpty()) trySend(ChatChunk(delta, false))
+                        val delta = parseDelta(data) ?: continue
+                        if (delta.isNotEmpty()) {
+                            received = true
+                            trySend(ChatChunk(delta, false))
+                        }
                     }
                 }
             } finally {
@@ -135,12 +138,25 @@ class OpenAiCompatibleAdapter {
                 activeConnections.remove(request.requestId)
             }
         } catch (throwable: Throwable) {
-            close(normalize(throwable))
+            if (received && throwable !is ProviderError) {
+                android.util.Log.w("ConvergeChat", "stream tail error ignored after content", throwable)
+            } else {
+                close(normalize(throwable))
+            }
         }
         cancelled.remove(request.requestId)
         cancelRequested.remove(request.requestId)
         close()
     }
+
+    /** 解析单个 SSE 帧的增量文本；非标准帧（如厂商心跳对象）返回 null 直接跳过。 */
+    private fun parseDelta(data: String): String? = runCatching {
+        JSONObject(data)
+            .optJSONArray("choices")
+            ?.optJSONObject(0)
+            ?.optJSONObject("delta")
+            ?.optString("content", "")
+    }.getOrNull()
 
     private fun open(
         url: String,

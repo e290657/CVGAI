@@ -1,0 +1,29 @@
+# CVGAI · Gradle
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 密钥与签名（绝对禁提交）
+*.jks
+*.keystore
+secrets.properties
+keystore.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 日志与临时
+*.log
+DOWNLOAD/
+
+# 本地工具解压（Gradle 发行包，130MB，禁入库）
+06_代码库/tools/
+*.zip

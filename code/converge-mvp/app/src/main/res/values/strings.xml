@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Converge AI</string>
+    <string name="m0_title">Converge AI · M0 build check</string>
+    <string name="m0_summary">This screen proves the toolchain works and that every control has an accessibility label.</string>
+    <string name="m0_start">Start setup</string>
+    <string name="m0_language">Language</string>
+    <string name="m0_about_a11y">Accessibility is part of the core architecture, not an add-on.</string>
+    <string name="m0_clicked">Setup started. This is sample data, not a real AI answer.</string>
+    <string name="m0_not_clicked">Waiting for input.</string>
+</resources>

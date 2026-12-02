@@ -1,0 +1,21 @@
+{
+  "project": "E:\\youxi\\CVGAI\\code\\converge-mvp",
+  "watch_dirs": ["E:\\youxi\\CVGAI\\code\\converge-mvp\\app\\src", "E:\\youxi\\CVGAI\\code\\converge-mvp\\gradle"],
+  "watch_exts": [".kt", ".kts", ".xml", ".toml", ".properties"],
+  "java_home": "E:\\androidsdk\\jdk-17.0.20.1+1",
+  "adb": "E:\\B\\MuMu\\nx_main\\adb.exe",
+  "serial": "127.0.0.1:16448",
+  "package": "com.cvgai.app",
+  "activity": "com.cvgai.app/.MainActivity",
+  "apk": "E:\\youxi\\CVGAI\\code\\converge-mvp\\app\\build\\outputs\\apk\\debug\\app-debug.apk",
+  "build_cmd": ["E:\\youxi\\CVGAI\\code\\converge-mvp\\gradlew.bat", "assembleDebug"],
+  "install_cmd": ["adb", "install", "-r", "{apk}"],
+  "launch_cmd": ["adb", "shell", "am", "start", "-n", "{activity}"],
+  "tts_on": true,
+  "tts_identity": "W",
+  "tts_script": "E:\\aiwork\\front_notify.py",
+  "python": "E:\\py\\python.exe",
+  "poll_interval": 3.0,
+  "debounce": 4.0,
+  "log": "E:\\youxi\\CVGAI\\06_代码库\\hotbuild.log"
+}

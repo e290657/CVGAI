@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Converge AI</string>
+    <string name="m0_title">Converge AI · M0 构建自检</string>
+    <string name="m0_summary">此页用于验证工具链可用，且每个控件都有无障碍名称。</string>
+    <string name="m0_start">开始设置</string>
+    <string name="m0_language">语言</string>
+    <string name="m0_about_a11y">无障碍属于核心架构，不是事后补丁。</string>
+    <string name="m0_clicked">已开始设置。这是测试数据，不是真实 AI 回答。</string>
+    <string name="m0_not_clicked">等待操作。</string>
+</resources>

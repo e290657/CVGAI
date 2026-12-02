@@ -1,0 +1,25 @@
+Windows           Microsoft Windows 11 专业版 10.0.26200.0
+CPU               AMD Ryzen 7 5700X 8-Core Processor             
+RAM_GB            47.9
+Elevated          False
+E_free_GB         61
+JDK17             openjdk version "17.0.20.1" 2026-08-18
+SDK_platforms     android-34, android-35, android-36
+SDK_build_tools   34.0.0, 35.0.0, 36.0.0
+SDK_ndk           28.2.13676358
+ADB               Android Debug Bridge version 1.0.41
+Git               git version 2.56.0.windows.2
+Gradle_local      Gradle 8.13
+Studio_zip        1322.6 MB
+Studio_dir        NOT INSTALLED
+MuMu_cli          {
+  "version": "6.8.17.0"
+}
+MuMu_vm2          name=CVGAI-Test started=True
+adb_devices       46F4C19309016177, I7AMY9IRT8UCMRY5, QKX4C20416003830, 127.0.0.1:16448, 192.168.3.14:5555, 192.168.3.15:5555, 192.168.3.6:5555, 192.168.3.7:5555
+Project           E:\youxi\CVGAI\code\converge-mvp
+APK               E:\youxi\CVGAI\code\converge-mvp\app\build\outputs\apk\debug\app-debug.apk  11235 KB
+Emu_root          uid=0(root) gid=0(root) groups=0(root) context=u:r:su:s0
+TalkBack          package:com.google.android.marvin.talkback
+A11y_enabled      com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService
+App_installed     package:com.cvgai.app

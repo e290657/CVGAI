@@ -1,0 +1,9 @@
+# CVGAI · AI 极简入口
+ROOT=E:\youxi\CVGAI
+READ: AGENTS.md -> 00_总索引\总索引.md -> 03_开发计划\03_当前任务清单.md
+TOOLS: 05_工具索引\01_工具总索引.md（实测路径，禁重复安装）
+RULES: 04_规范\（文档/代码/命名/无障碍/Compose语义/依赖许可/安全）
+STACK: Kotlin+Compose+M3+Navigation+Coroutines+Flow+ViewModel+Hilt+Room+DataStore+Retrofit/OkHttp+WorkManager+Keystore+kotlinx.serialization
+BUILD: 06_代码库\converge-mvp；gradlew.bat assembleDebug；JDK17=E:\androidsdk\jdk-17.0.20.1+1
+EMU: MuMu12 E:\B\MuMu；TalkBack 必开；热编译=E:\b\apk-hotbuild + 06_代码库\hotbuild\config.json
+HARD: 密钥只记路径 E:\UZML\WYZV.MD；禁 TGS 进 UI；未实测禁写通过；M0 验收前禁进 M1

@@ -1,0 +1,335 @@
+{
+  "page": "debate_run",
+  "serial": "127.0.0.1:16448",
+  "node_count": 41,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "返回 讨论过程 示例讨论，按轮进行，每个模型保留自己的观点。 讨论主题 例如：本地存储是否够用 轮次 2 轮 进行中 第 1 轮 模型甲 示例观点：本地优先，网络可选，不强制账号。 模型乙 示例观点：本地优先可行，但同步要有明确开关。 第 2 轮 模型甲 示例回应：同意，同步默认关闭，用户开启才用。 模型乙 示例回应：那分歧只在密钥如何备份。 暂停 生成报告 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1046][872,1112]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1129][872,1195]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][108,83]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,207][872,301]",
+      "class": "android.view.View",
+      "subtree": "讨论主题 例如：本地存储是否够用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,318][872,412]",
+      "class": "android.view.View",
+      "subtree": "轮次 2 轮"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,538][872,632]",
+      "class": "android.view.View",
+      "subtree": "模型甲 示例观点：本地优先，网络可选，不强制账号。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,649][872,743]",
+      "class": "android.view.View",
+      "subtree": "模型乙 示例观点：本地优先可行，但同步要有明确开关。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,824][872,918]",
+      "class": "android.view.View",
+      "subtree": "模型甲 示例回应：同意，同步默认关闭，用户开启才用。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,935][872,1029]",
+      "class": "android.view.View",
+      "subtree": "模型乙 示例回应：那分歧只在密钥如何备份。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1046][872,1112]",
+      "class": "android.view.View",
+      "subtree": "暂停"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1129][872,1195]",
+      "class": "android.view.View",
+      "subtree": "生成报告"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,17][108,83]",
+      "class": "android.view.View",
+      "subtree": "返回"
+    },
+    {
+      "text": "2 轮",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,371][86,395]",
+      "class": "android.widget.TextView",
+      "subtree": "2 轮"
+    },
+    {
+      "text": "例如：本地存储是否够用",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,260][270,284]",
+      "class": "android.widget.TextView",
+      "subtree": "例如：本地存储是否够用"
+    },
+    {
+      "text": "暂停",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[428,1067][472,1092]",
+      "class": "android.widget.TextView",
+      "subtree": "暂停"
+    },
+    {
+      "text": "模型乙",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,666][122,702]",
+      "class": "android.widget.TextView",
+      "subtree": "模型乙"
+    },
+    {
+      "text": "模型乙",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,952][122,988]",
+      "class": "android.widget.TextView",
+      "subtree": "模型乙"
+    },
+    {
+      "text": "模型甲",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,555][122,591]",
+      "class": "android.widget.TextView",
+      "subtree": "模型甲"
+    },
+    {
+      "text": "模型甲",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,841][122,877]",
+      "class": "android.widget.TextView",
+      "subtree": "模型甲"
+    },
+    {
+      "text": "测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1212][108,1236]",
+      "class": "android.widget.TextView",
+      "subtree": "测试数据"
+    },
+    {
+      "text": "生成报告",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,1150][494,1175]",
+      "class": "android.widget.TextView",
+      "subtree": "生成报告"
+    },
+    {
+      "text": "示例回应：同意，同步默认关闭，用户开启才用。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,877][490,901]",
+      "class": "android.widget.TextView",
+      "subtree": "示例回应：同意，同步默认关闭，用户开启才用。"
+    },
+    {
+      "text": "示例回应：那分歧只在密钥如何备份。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,988][390,1012]",
+      "class": "android.widget.TextView",
+      "subtree": "示例回应：那分歧只在密钥如何备份。"
+    },
+    {
+      "text": "示例观点：本地优先可行，但同步要有明确开关。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,702][490,726]",
+      "class": "android.widget.TextView",
+      "subtree": "示例观点：本地优先可行，但同步要有明确开关。"
+    },
+    {
+      "text": "示例观点：本地优先，网络可选，不强制账号。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,591][470,615]",
+      "class": "android.widget.TextView",
+      "subtree": "示例观点：本地优先，网络可选，不强制账号。"
+    },
+    {
+      "text": "示例讨论，按轮进行，每个模型保留自己的观点。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,166][468,190]",
+      "class": "android.widget.TextView",
+      "subtree": "示例讨论，按轮进行，每个模型保留自己的观点。"
+    },
+    {
+      "text": "第 1 轮",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,485][872,521]",
+      "class": "android.widget.TextView",
+      "subtree": "第 1 轮"
+    },
+    {
+      "text": "第 2 轮",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,771][872,807]",
+      "class": "android.widget.TextView",
+      "subtree": "第 2 轮"
+    },
+    {
+      "text": "讨论主题",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,224][146,260]",
+      "class": "android.widget.TextView",
+      "subtree": "讨论主题"
+    },
+    {
+      "text": "讨论过程",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,100][872,149]",
+      "class": "android.widget.TextView",
+      "subtree": "讨论过程"
+    },
+    {
+      "text": "轮次",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,335][98,371]",
+      "class": "android.widget.TextView",
+      "subtree": "轮次"
+    },
+    {
+      "text": "返回",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[46,35][90,66]",
+      "class": "android.widget.TextView",
+      "subtree": "返回"
+    },
+    {
+      "text": "进行中",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,429][872,457]",
+      "class": "android.widget.TextView",
+      "subtree": "进行中"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "page": "onboarding",
+  "serial": "127.0.0.1:16448",
+  "node_count": 30,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "欢迎使用 Converge AI 一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。 应用语言 跟随系统 中文 English 无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。 测试数据 开始使用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,188][872,254]",
+      "class": "android.view.View",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,188][872,254]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,271][872,337]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,354][872,420]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,610][872,676]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,204][73,238]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,287][73,321]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,370][73,404]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,459][850,530]",
+      "class": "android.view.View",
+      "subtree": "无障碍优先 每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,271][872,337]",
+      "class": "android.view.View",
+      "subtree": "中文"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,354][872,420]",
+      "class": "android.view.View",
+      "subtree": "English"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,610][872,676]",
+      "class": "android.view.View",
+      "subtree": "开始使用"
+    },
+    {
+      "text": "English",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,373][166,401]",
+      "class": "android.widget.TextView",
+      "subtree": "English"
+    },
+    {
+      "text": "一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,83][576,107]",
+      "class": "android.widget.TextView",
+      "subtree": "一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。"
+    },
+    {
+      "text": "中文",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,290][136,318]",
+      "class": "android.widget.TextView",
+      "subtree": "中文"
+    },
+    {
+      "text": "应用语言",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,135][872,171]",
+      "class": "android.widget.TextView",
+      "subtree": "应用语言"
+    },
+    {
+      "text": "开始使用",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,631][494,656]",
+      "class": "android.widget.TextView",
+      "subtree": "开始使用"
+    },
+    {
+      "text": "无障碍优先",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,459][170,495]",
+      "class": "android.widget.TextView",
+      "subtree": "无障碍优先"
+    },
+    {
+      "text": "欢迎使用 Converge AI",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][872,66]",
+      "class": "android.widget.TextView",
+      "subtree": "欢迎使用 Converge AI"
+    },
+    {
+      "text": "每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,506][710,530]",
+      "class": "android.widget.TextView",
+      "subtree": "每个控件都有朗读名称，进页焦点落标题，文字最大可放大到百分之二百。"
+    },
+    {
+      "text": "测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,569][108,593]",
+      "class": "android.widget.TextView",
+      "subtree": "测试数据"
+    },
+    {
+      "text": "跟随系统",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,207][182,235]",
+      "class": "android.widget.TextView",
+      "subtree": "跟随系统"
+    }
+  ]
+}

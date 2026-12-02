@@ -1,6 +1,7 @@
 package com.cvgai.app.feature.debate
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.res.stringResource
 import com.cvgai.app.R
 import com.cvgai.app.core.a11y.ActionButton
@@ -44,10 +45,12 @@ fun DebateRunScreen(
                 currentRound = turn.round
                 SectionHeaderText(stringResource(R.string.debate_round_fmt, turn.round))
             }
-            InfoRow(
-                label = stringResource(turn.speakerRes),
-                value = stringResource(turn.textRes)
-            )
+            key(turn.textRes) {
+                InfoRow(
+                    label = stringResource(turn.speakerRes),
+                    value = stringResource(turn.textRes)
+                )
+            }
         }
 
         ActionButton(

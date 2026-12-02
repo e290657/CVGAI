@@ -1,0 +1,247 @@
+{
+  "page": "compare",
+  "serial": "127.0.0.1:16448",
+  "node_count": 30,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "返回 比较中心 共识、独有观点、矛盾、风险、未验证项。 共识 示例：不强制注册账号。 示例：默认本地存储。 示例：无障碍属核心功能。 独有观点 示例：总指挥甲主张加同步开关。 示例：总指挥乙主张 Provider 可替换层。 矛盾 示例：甲要尽快同步，乙主张后置。 示例：甲允许云端密钥，乙只留本机。 风险 示例：密钥备份方案不明可能锁死用户。 示例：测试数据可能被误认为真实输出。 未验证 示例：离线模型体积未实测。 示例：长讨论耗电未知。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][108,83]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,17][108,83]",
+      "class": "android.view.View",
+      "subtree": "返回"
+    },
+    {
+      "text": "共识",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,218][872,254]",
+      "class": "android.widget.TextView",
+      "subtree": "共识"
+    },
+    {
+      "text": "共识、独有观点、矛盾、风险、未验证项。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,166][408,190]",
+      "class": "android.widget.TextView",
+      "subtree": "共识、独有观点、矛盾、风险、未验证项。"
+    },
+    {
+      "text": "未验证",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1221][872,1257]",
+      "class": "android.widget.TextView",
+      "subtree": "未验证"
+    },
+    {
+      "text": "比较中心",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,100][872,149]",
+      "class": "android.widget.TextView",
+      "subtree": "比较中心"
+    },
+    {
+      "text": "测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1440][108,1464]",
+      "class": "android.widget.TextView",
+      "subtree": "测试数据"
+    },
+    {
+      "text": "独有观点",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,531][872,567]",
+      "class": "android.widget.TextView",
+      "subtree": "独有观点"
+    },
+    {
+      "text": "矛盾",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,761][872,797]",
+      "class": "android.widget.TextView",
+      "subtree": "矛盾"
+    },
+    {
+      "text": "示例：不强制注册账号。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,271][872,337]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：不强制注册账号。"
+    },
+    {
+      "text": "示例：密钥备份方案不明可能锁死用户。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1044][872,1110]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：密钥备份方案不明可能锁死用户。"
+    },
+    {
+      "text": "示例：总指挥乙主张 Provider 可替换层。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,667][872,733]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：总指挥乙主张 Provider 可替换层。"
+    },
+    {
+      "text": "示例：总指挥甲主张加同步开关。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,584][872,650]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：总指挥甲主张加同步开关。"
+    },
+    {
+      "text": "示例：无障碍属核心功能。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,437][872,503]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：无障碍属核心功能。"
+    },
+    {
+      "text": "示例：测试数据可能被误认为真实输出。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1127][872,1193]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：测试数据可能被误认为真实输出。"
+    },
+    {
+      "text": "示例：甲允许云端密钥，乙只留本机。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,897][872,963]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：甲允许云端密钥，乙只留本机。"
+    },
+    {
+      "text": "示例：甲要尽快同步，乙主张后置。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,814][872,880]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：甲要尽快同步，乙主张后置。"
+    },
+    {
+      "text": "示例：离线模型体积未实测。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1274][872,1340]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：离线模型体积未实测。"
+    },
+    {
+      "text": "示例：长讨论耗电未知。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1357][872,1423]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：长讨论耗电未知。"
+    },
+    {
+      "text": "示例：默认本地存储。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,354][872,420]",
+      "class": "android.widget.TextView",
+      "subtree": "示例：默认本地存储。"
+    },
+    {
+      "text": "返回",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[46,35][90,66]",
+      "class": "android.widget.TextView",
+      "subtree": "返回"
+    },
+    {
+      "text": "风险",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,991][872,1027]",
+      "class": "android.widget.TextView",
+      "subtree": "风险"
+    }
+  ]
+}

@@ -8,6 +8,8 @@
     <string name="common_empty">Nothing here yet</string>
     <string name="common_error">Something went wrong</string>
     <string name="common_selected">Selected</string>
+    <string name="common_unselected">Not selected</string>
+    <string name="session_message_count">%1$d messages</string>
 
     <string name="onboarding_title">Welcome to Converge AI</string>
     <string name="onboarding_summary">One workspace for several AI models. They answer on their own, then you compare.</string>
@@ -100,6 +102,7 @@
     <string name="settings_theme_light">Light</string>
     <string name="settings_theme_dark">Dark</string>
     <string name="settings_font">Text size</string>
+    <string name="settings_font_system">Follow system</string>
     <string name="settings_font_normal">Normal</string>
     <string name="settings_font_large">Large</string>
     <string name="settings_font_huge">Largest</string>

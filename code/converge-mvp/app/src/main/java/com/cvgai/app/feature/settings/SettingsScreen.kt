@@ -20,7 +20,7 @@ fun SettingsScreen(
     onBack: () -> Unit,
     onLanguageChange: (String?) -> Unit,
     onDarkThemeChange: (Boolean?) -> Unit,
-    onFontScaleChange: (Float) -> Unit,
+    onFontScaleChange: (Float?) -> Unit,
     onClearData: () -> Unit
 ) {
     PageScaffold(
@@ -63,6 +63,11 @@ fun SettingsScreen(
         )
 
         SectionHeader(R.string.settings_font)
+        ChoiceRow(
+            text = stringResource(R.string.settings_font_system),
+            selected = state.fontScale == null,
+            onClick = { onFontScaleChange(null) }
+        )
         ChoiceRow(
             text = stringResource(R.string.settings_font_normal),
             selected = state.fontScale == 1.0f,

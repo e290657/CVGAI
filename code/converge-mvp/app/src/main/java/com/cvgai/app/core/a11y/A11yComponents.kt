@@ -35,6 +35,7 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
@@ -177,7 +178,11 @@ fun StatePanel(
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        Text(stringResource(titleRes), style = MaterialTheme.typography.titleMedium)
+        Text(
+            text = stringResource(titleRes),
+            style = MaterialTheme.typography.titleMedium,
+            modifier = Modifier.semantics { heading() }
+        )
         Text(
             stringResource(bodyRes),
             style = MaterialTheme.typography.bodyMedium,
@@ -196,11 +201,12 @@ fun ChoiceRow(
     selected: Boolean,
     onClick: () -> Unit
 ) {
+    val stateText = stringResource(if (selected) R.string.common_selected else R.string.common_unselected)
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .heightIn(min = 48.dp)
-            .semantics(mergeDescendants = true) { }
+            .semantics(mergeDescendants = true) { stateDescription = stateText }
             .selectable(
                 selected = selected,
                 role = Role.RadioButton,
@@ -215,14 +221,6 @@ fun ChoiceRow(
             style = MaterialTheme.typography.bodyLarge,
             modifier = Modifier.padding(start = 12.dp)
         )
-        if (selected) {
-            Text(
-                text = stringResource(R.string.common_selected),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.padding(start = 8.dp)
-            )
-        }
     }
 }
 
@@ -233,11 +231,12 @@ fun ToggleRow(
     checked: Boolean,
     onClick: () -> Unit
 ) {
+    val stateText = stringResource(if (checked) R.string.common_selected else R.string.common_unselected)
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .heightIn(min = 48.dp)
-            .semantics(mergeDescendants = true) { }
+            .semantics(mergeDescendants = true) { stateDescription = stateText }
             .toggleable(
                 value = checked,
                 role = Role.Checkbox,
@@ -252,14 +251,6 @@ fun ToggleRow(
             style = MaterialTheme.typography.bodyLarge,
             modifier = Modifier.padding(start = 12.dp)
         )
-        if (checked) {
-            Text(
-                text = stringResource(R.string.common_selected),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.padding(start = 8.dp)
-            )
-        }
     }
 }
 

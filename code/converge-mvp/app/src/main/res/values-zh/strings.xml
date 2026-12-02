@@ -8,6 +8,8 @@
     <string name="common_empty">暂无内容</string>
     <string name="common_error">出错了</string>
     <string name="common_selected">已选中</string>
+    <string name="common_unselected">未选中</string>
+    <string name="session_message_count">%1$d 条消息</string>
 
     <string name="onboarding_title">欢迎使用 Converge AI</string>
     <string name="onboarding_summary">一个工作空间接入多个 AI 模型，各自独立回答，由你来比较。</string>
@@ -100,6 +102,7 @@
     <string name="settings_theme_light">浅色</string>
     <string name="settings_theme_dark">深色</string>
     <string name="settings_font">字号</string>
+    <string name="settings_font_system">跟随系统</string>
     <string name="settings_font_normal">标准</string>
     <string name="settings_font_large">大</string>
     <string name="settings_font_huge">最大</string>

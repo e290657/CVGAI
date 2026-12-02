@@ -56,7 +56,7 @@ fun ConvergeApp() {
 
     CVGAITheme(darkTheme = dark) {
         CompositionLocalProvider(
-            LocalDensity provides Density(density = density.density, fontScale = state.fontScale)
+            LocalDensity provides Density(density = density.density, fontScale = state.fontScale ?: density.fontScale)
         ) {
             Surface(
                 modifier = Modifier.fillMaxSize(),
@@ -107,7 +107,7 @@ fun ConvergeApp() {
                         DebateRunScreen(
                             state = state,
                             onBack = { navController.popBackStack() },
-                            onReport = { navController.navigate(Routes.REPORT) }
+                            onReport = { navController.navigate(Routes.REPORT) { launchSingleTop = true } }
                         )
                     }
                     composable(Routes.REPORT) {

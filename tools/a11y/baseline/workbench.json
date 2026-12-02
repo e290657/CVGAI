@@ -1,0 +1,367 @@
+{
+  "page": "workbench",
+  "serial": "127.0.0.1:16448",
+  "node_count": 45,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "工作台 新建任务、继续会话，或发起多模型讨论。 工作台 4 个会话，3 个服务 最近会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 新任务 发起讨论 报告中心 比较中心 服务管理 设置 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1047][872,1113]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,124][872,218]",
+      "class": "android.view.View",
+      "subtree": "工作台 4 个会话，3 个服务"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,632][872,698]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,715][872,781]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,798][872,864]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,881][872,947]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,964][872,1030]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1047][872,1113]",
+      "class": "android.view.View",
+      "subtree": "设置"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,299][872,393]",
+      "class": "android.view.View",
+      "subtree": "评审：离线优先 今天 10:20 12 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,410][872,504]",
+      "class": "android.view.View",
+      "subtree": "对比三个模型的回答 昨天 21:05 8 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,521][872,615]",
+      "class": "android.view.View",
+      "subtree": "读屏焦点顺序讨论 11月30日 5 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,632][872,698]",
+      "class": "android.view.View",
+      "subtree": "新任务"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,715][872,781]",
+      "class": "android.view.View",
+      "subtree": "发起讨论"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,798][872,864]",
+      "class": "android.view.View",
+      "subtree": "报告中心"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,881][872,947]",
+      "class": "android.view.View",
+      "subtree": "比较中心"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,964][872,1030]",
+      "class": "android.view.View",
+      "subtree": "服务管理"
+    },
+    {
+      "text": "11月30日",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,574][134,598]",
+      "class": "android.widget.TextView",
+      "subtree": "11月30日"
+    },
+    {
+      "text": "12 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[753,334][850,359]",
+      "class": "android.widget.TextView",
+      "subtree": "12 条消息"
+    },
+    {
+      "text": "4 个会话，3 个服务",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,177][222,201]",
+      "class": "android.widget.TextView",
+      "subtree": "4 个会话，3 个服务"
+    },
+    {
+      "text": "5 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[766,556][850,581]",
+      "class": "android.widget.TextView",
+      "subtree": "5 条消息"
+    },
+    {
+      "text": "8 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[766,445][850,470]",
+      "class": "android.widget.TextView",
+      "subtree": "8 条消息"
+    },
+    {
+      "text": "今天 10:20",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,352][144,376]",
+      "class": "android.widget.TextView",
+      "subtree": "今天 10:20"
+    },
+    {
+      "text": "发起讨论",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,736][494,761]",
+      "class": "android.widget.TextView",
+      "subtree": "发起讨论"
+    },
+    {
+      "text": "对比三个模型的回答",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,427][266,463]",
+      "class": "android.widget.TextView",
+      "subtree": "对比三个模型的回答"
+    },
+    {
+      "text": "工作台",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][872,66]",
+      "class": "android.widget.TextView",
+      "subtree": "工作台"
+    },
+    {
+      "text": "工作台",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,141][122,177]",
+      "class": "android.widget.TextView",
+      "subtree": "工作台"
+    },
+    {
+      "text": "报告中心",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,819][494,844]",
+      "class": "android.widget.TextView",
+      "subtree": "报告中心"
+    },
+    {
+      "text": "新任务",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[417,653][483,678]",
+      "class": "android.widget.TextView",
+      "subtree": "新任务"
+    },
+    {
+      "text": "新建任务、继续会话，或发起多模型讨论。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,83][408,107]",
+      "class": "android.widget.TextView",
+      "subtree": "新建任务、继续会话，或发起多模型讨论。"
+    },
+    {
+      "text": "昨天 21:05",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,463][144,487]",
+      "class": "android.widget.TextView",
+      "subtree": "昨天 21:05"
+    },
+    {
+      "text": "最近会话",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,246][872,282]",
+      "class": "android.widget.TextView",
+      "subtree": "最近会话"
+    },
+    {
+      "text": "服务管理",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,985][494,1010]",
+      "class": "android.widget.TextView",
+      "subtree": "服务管理"
+    },
+    {
+      "text": "比较中心",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[406,902][494,927]",
+      "class": "android.widget.TextView",
+      "subtree": "比较中心"
+    },
+    {
+      "text": "测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1130][108,1154]",
+      "class": "android.widget.TextView",
+      "subtree": "测试数据"
+    },
+    {
+      "text": "设置",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[428,1068][472,1093]",
+      "class": "android.widget.TextView",
+      "subtree": "设置"
+    },
+    {
+      "text": "评审：离线优先",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,316][218,352]",
+      "class": "android.widget.TextView",
+      "subtree": "评审：离线优先"
+    },
+    {
+      "text": "读屏焦点顺序讨论",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,538][242,574]",
+      "class": "android.widget.TextView",
+      "subtree": "读屏焦点顺序讨论"
+    }
+  ]
+}

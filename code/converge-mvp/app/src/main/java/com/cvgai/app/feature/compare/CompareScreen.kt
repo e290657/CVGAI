@@ -1,6 +1,7 @@
 package com.cvgai.app.feature.compare
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.res.stringResource
 import com.cvgai.app.R
 import com.cvgai.app.core.a11y.BulletRow
@@ -23,7 +24,7 @@ fun CompareScreen(
         MockRepository.compareGroups.forEach { group ->
             SectionHeader(group.titleRes)
             group.items.forEach { itemRes ->
-                BulletRow(stringResource(itemRes))
+                key(itemRes) { BulletRow(stringResource(itemRes)) }
             }
         }
         MockBadge()

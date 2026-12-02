@@ -18,7 +18,8 @@ fun ChiefReportScreen(
     state: AppState,
     onBack: () -> Unit
 ) {
-    val report = MockRepository.reports[state.reportIndex]
+    val report = MockRepository.reports.getOrNull(state.reportIndex)
+        ?: MockRepository.reports.first()
 
     PageScaffold(
         titleRes = R.string.report_title,

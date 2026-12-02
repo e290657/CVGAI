@@ -1,0 +1,535 @@
+{
+  "page": "settings",
+  "serial": "127.0.0.1:16448",
+  "node_count": 66,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "返回 设置 语言、主题、字号、无障碍与数据。 语言 跟随系统 中文 English 主题 跟随系统 浅色 深色 字号 跟随系统 标准 大 最大 无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。 数据 清空测试数据 隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1063][872,1129]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1146][872,1212]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1425][872,1491]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][108,83]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,271][872,337]",
+      "class": "android.view.View",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,271][872,337]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,354][872,420]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,437][872,503]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,584][872,650]",
+      "class": "android.view.View",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,584][872,650]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,667][872,733]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,750][872,816]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,897][872,963]",
+      "class": "android.view.View",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,897][872,963]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,980][872,1046]",
+      "class": "android.widget.RadioButton",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,1079][73,1113]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,1162][73,1196]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,287][73,321]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,370][73,404]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,453][73,487]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,600][73,634]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,683][73,717]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,766][73,800]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,913][73,947]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[39,996][73,1030]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1251][850,1322]",
+      "class": "android.view.View",
+      "subtree": "无障碍 标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1530][850,1600]",
+      "class": "android.view.View",
+      "subtree": "隐私 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1063][872,1129]",
+      "class": "android.view.View",
+      "subtree": "大"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1146][872,1212]",
+      "class": "android.view.View",
+      "subtree": "最大"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1425][872,1491]",
+      "class": "android.view.View",
+      "subtree": "清空测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,17][108,83]",
+      "class": "android.view.View",
+      "subtree": "返回"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,354][872,420]",
+      "class": "android.view.View",
+      "subtree": "中文"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,437][872,503]",
+      "class": "android.view.View",
+      "subtree": "English"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,667][872,733]",
+      "class": "android.view.View",
+      "subtree": "浅色"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,750][872,816]",
+      "class": "android.view.View",
+      "subtree": "深色"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,980][872,1046]",
+      "class": "android.view.View",
+      "subtree": "标准"
+    },
+    {
+      "text": "English",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,456][166,484]",
+      "class": "android.widget.TextView",
+      "subtree": "English"
+    },
+    {
+      "text": "不强制账号，默认无遥测，默认不上传；密钥只留本机。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1577][550,1600]",
+      "class": "android.widget.TextView",
+      "subtree": "不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "中文",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,373][136,401]",
+      "class": "android.widget.TextView",
+      "subtree": "中文"
+    },
+    {
+      "text": "主题",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,531][872,567]",
+      "class": "android.widget.TextView",
+      "subtree": "主题"
+    },
+    {
+      "text": "大",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,1082][113,1110]",
+      "class": "android.widget.TextView",
+      "subtree": "大"
+    },
+    {
+      "text": "字号",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,844][872,880]",
+      "class": "android.widget.TextView",
+      "subtree": "字号"
+    },
+    {
+      "text": "数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1372][872,1408]",
+      "class": "android.widget.TextView",
+      "subtree": "数据"
+    },
+    {
+      "text": "无障碍",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1251][122,1287]",
+      "class": "android.widget.TextView",
+      "subtree": "无障碍"
+    },
+    {
+      "text": "最大",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,1165][136,1193]",
+      "class": "android.widget.TextView",
+      "subtree": "最大"
+    },
+    {
+      "text": "标准",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,999][136,1027]",
+      "class": "android.widget.TextView",
+      "subtree": "标准"
+    },
+    {
+      "text": "标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1298][658,1322]",
+      "class": "android.widget.TextView",
+      "subtree": "标题带 heading 语义，每行整行朗读，按钮触控区不小于四十八 dp。"
+    },
+    {
+      "text": "浅色",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,686][136,714]",
+      "class": "android.widget.TextView",
+      "subtree": "浅色"
+    },
+    {
+      "text": "深色",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,769][136,797]",
+      "class": "android.widget.TextView",
+      "subtree": "深色"
+    },
+    {
+      "text": "清空测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[384,1446][516,1471]",
+      "class": "android.widget.TextView",
+      "subtree": "清空测试数据"
+    },
+    {
+      "text": "设置",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,100][872,149]",
+      "class": "android.widget.TextView",
+      "subtree": "设置"
+    },
+    {
+      "text": "语言",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,218][872,254]",
+      "class": "android.widget.TextView",
+      "subtree": "语言"
+    },
+    {
+      "text": "语言、主题、字号、无障碍与数据。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,166][348,190]",
+      "class": "android.widget.TextView",
+      "subtree": "语言、主题、字号、无障碍与数据。"
+    },
+    {
+      "text": "跟随系统",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,290][182,318]",
+      "class": "android.widget.TextView",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "跟随系统",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,603][182,631]",
+      "class": "android.widget.TextView",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "跟随系统",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[90,916][182,944]",
+      "class": "android.widget.TextView",
+      "subtree": "跟随系统"
+    },
+    {
+      "text": "返回",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[46,35][90,66]",
+      "class": "android.widget.TextView",
+      "subtree": "返回"
+    },
+    {
+      "text": "隐私",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1530][98,1566]",
+      "class": "android.widget.TextView",
+      "subtree": "隐私"
+    }
+  ]
+}

@@ -55,10 +55,17 @@ object AppPrefs {
         editor.apply()
     }
 
-    fun fontScale(context: Context): Float = prefs(context).getFloat(KEY_FONT, 1.0f)
+    /** null=跟随系统 */
+    fun fontScale(context: Context): Float? {
+        val p = prefs(context)
+        if (!p.contains(KEY_FONT)) return null
+        return p.getFloat(KEY_FONT, 1.0f)
+    }
 
-    fun setFontScale(context: Context, scale: Float) {
-        prefs(context).edit().putFloat(KEY_FONT, scale).apply()
+    fun setFontScale(context: Context, scale: Float?) {
+        val editor = prefs(context).edit()
+        if (scale == null) editor.remove(KEY_FONT) else editor.putFloat(KEY_FONT, scale)
+        editor.apply()
     }
 
     fun onboarded(context: Context): Boolean = prefs(context).getBoolean(KEY_ONBOARDED, false)

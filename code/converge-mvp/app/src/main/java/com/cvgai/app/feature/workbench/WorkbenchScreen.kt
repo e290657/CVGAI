@@ -1,6 +1,7 @@
 package com.cvgai.app.feature.workbench
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.res.stringResource
 import com.cvgai.app.R
 import com.cvgai.app.core.a11y.ActionButton
@@ -36,13 +37,15 @@ fun WorkbenchScreen(
 
         SectionHeader(R.string.workbench_recent_title)
         MockRepository.sessions.forEach { session ->
-            InfoRow(
-                label = stringResource(session.titleRes),
-                value = stringResource(session.timeRes),
-                status = session.messageCount.toString(),
-                onClickLabel = stringResource(R.string.workbench_open_sessions),
-                onClick = onNewTask
-            )
+            key(session.id) {
+                InfoRow(
+                    label = stringResource(session.titleRes),
+                    value = stringResource(session.timeRes),
+                    status = stringResource(R.string.session_message_count, session.messageCount),
+                    onClickLabel = stringResource(R.string.workbench_open_sessions),
+                    onClick = onNewTask
+                )
+            }
         }
 
         ActionButton(textRes = R.string.workbench_new_task, onClick = onNewTask)

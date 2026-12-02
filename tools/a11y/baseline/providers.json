@@ -1,0 +1,319 @@
+{
+  "page": "providers",
+  "serial": "127.0.0.1:16448",
+  "node_count": 39,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "返回 服务管理 密钥只留本机，默认不上传任何内容。 服务管理 DeepSeek 兼容接口 deepseek-chat 可用 测试 DeepSeek 兼容接口 OpenAI 兼容接口 gpt-4.1-mini 未配密钥 测试 OpenAI 兼容接口 本地 Ollama bonsai25:27b 已停用 测试 本地 Ollama 密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][108,83]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,271][872,365]",
+      "class": "android.view.View",
+      "subtree": "DeepSeek 兼容接口 deepseek-chat 可用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,382][872,448]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,465][872,559]",
+      "class": "android.view.View",
+      "subtree": "OpenAI 兼容接口 gpt-4.1-mini 未配密钥"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,576][872,642]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,659][872,753]",
+      "class": "android.view.View",
+      "subtree": "本地 Ollama bonsai25:27b 已停用"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,770][872,836]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,853][872,947]",
+      "class": "android.view.View",
+      "subtree": "密钥存于账户总账，不写入源码。 不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,17][108,83]",
+      "class": "android.view.View",
+      "subtree": "返回"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,382][872,448]",
+      "class": "android.view.View",
+      "subtree": "测试 DeepSeek 兼容接口"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,576][872,642]",
+      "class": "android.view.View",
+      "subtree": "测试 OpenAI 兼容接口"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,770][872,836]",
+      "class": "android.view.View",
+      "subtree": "测试 本地 Ollama"
+    },
+    {
+      "text": "DeepSeek 兼容接口",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,288][261,324]",
+      "class": "android.widget.TextView",
+      "subtree": "DeepSeek 兼容接口"
+    },
+    {
+      "text": "OpenAI 兼容接口",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,482][232,518]",
+      "class": "android.widget.TextView",
+      "subtree": "OpenAI 兼容接口"
+    },
+    {
+      "text": "bonsai25:27b",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,712][169,736]",
+      "class": "android.widget.TextView",
+      "subtree": "bonsai25:27b"
+    },
+    {
+      "text": "deepseek-chat",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,324][181,348]",
+      "class": "android.widget.TextView",
+      "subtree": "deepseek-chat"
+    },
+    {
+      "text": "gpt-4.1-mini",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,518][157,542]",
+      "class": "android.widget.TextView",
+      "subtree": "gpt-4.1-mini"
+    },
+    {
+      "text": "不强制账号，默认无遥测，默认不上传；密钥只留本机。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,906][550,930]",
+      "class": "android.widget.TextView",
+      "subtree": "不强制账号，默认无遥测，默认不上传；密钥只留本机。"
+    },
+    {
+      "text": "可用",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[806,306][850,331]",
+      "class": "android.widget.TextView",
+      "subtree": "可用"
+    },
+    {
+      "text": "密钥只留本机，默认不上传任何内容。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,166][368,190]",
+      "class": "android.widget.TextView",
+      "subtree": "密钥只留本机，默认不上传任何内容。"
+    },
+    {
+      "text": "密钥存于账户总账，不写入源码。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,870][410,906]",
+      "class": "android.widget.TextView",
+      "subtree": "密钥存于账户总账，不写入源码。"
+    },
+    {
+      "text": "已停用",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[784,694][850,719]",
+      "class": "android.widget.TextView",
+      "subtree": "已停用"
+    },
+    {
+      "text": "服务管理",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,100][872,149]",
+      "class": "android.widget.TextView",
+      "subtree": "服务管理"
+    },
+    {
+      "text": "服务管理",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,218][872,254]",
+      "class": "android.widget.TextView",
+      "subtree": "服务管理"
+    },
+    {
+      "text": "未配密钥",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[762,500][850,525]",
+      "class": "android.widget.TextView",
+      "subtree": "未配密钥"
+    },
+    {
+      "text": "本地 Ollama",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,676][180,712]",
+      "class": "android.widget.TextView",
+      "subtree": "本地 Ollama"
+    },
+    {
+      "text": "测试 DeepSeek 兼容接口",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[330,400][570,431]",
+      "class": "android.widget.TextView",
+      "subtree": "测试 DeepSeek 兼容接口"
+    },
+    {
+      "text": "测试 OpenAI 兼容接口",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[343,594][557,625]",
+      "class": "android.widget.TextView",
+      "subtree": "测试 OpenAI 兼容接口"
+    },
+    {
+      "text": "测试 本地 Ollama",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[366,788][534,819]",
+      "class": "android.widget.TextView",
+      "subtree": "测试 本地 Ollama"
+    },
+    {
+      "text": "测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,964][108,988]",
+      "class": "android.widget.TextView",
+      "subtree": "测试数据"
+    },
+    {
+      "text": "返回",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[46,35][90,66]",
+      "class": "android.widget.TextView",
+      "subtree": "返回"
+    }
+  ]
+}

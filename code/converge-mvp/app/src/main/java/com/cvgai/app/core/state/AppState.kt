@@ -2,7 +2,6 @@ package com.cvgai.app.core.state
 
 import android.content.Context
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateMapOf
@@ -23,7 +22,7 @@ enum class ConnectionState { IDLE, TESTING, OK, FAIL }
 class AppState(context: Context) {
 
     var darkTheme: Boolean? by mutableStateOf(AppPrefs.darkTheme(context))
-    var fontScale: Float by mutableFloatStateOf(AppPrefs.fontScale(context))
+    var fontScale: Float? by mutableStateOf(AppPrefs.fontScale(context))
     var languageTag: String? by mutableStateOf(AppPrefs.languageTag(context))
     var onboarded: Boolean by mutableStateOf(AppPrefs.onboarded(context))
 

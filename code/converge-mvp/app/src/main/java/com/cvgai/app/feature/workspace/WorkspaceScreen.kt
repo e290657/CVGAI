@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -32,11 +33,13 @@ fun WorkspaceScreen(
     ) {
         SectionHeader(R.string.workspace_sessions_title)
         MockRepository.sessions.forEach { session ->
-            InfoRow(
-                label = stringResource(session.titleRes),
-                value = stringResource(session.timeRes),
-                status = session.messageCount.toString()
-            )
+            key(session.id) {
+                InfoRow(
+                    label = stringResource(session.titleRes),
+                    value = stringResource(session.timeRes),
+                    status = stringResource(R.string.session_message_count, session.messageCount)
+                )
+            }
         }
 
         InfoRow(
@@ -45,14 +48,16 @@ fun WorkspaceScreen(
         )
 
         state.messages.forEach { message ->
-            InfoRow(
-                label = stringResource(
-                    if (message.fromUser) R.string.workspace_speaker_user
-                    else R.string.workspace_speaker_ai
-                ),
-                value = message.arg?.let { stringResource(message.textRes, it) }
-                    ?: stringResource(message.textRes)
-            )
+            key(message.id) {
+                InfoRow(
+                    label = stringResource(
+                        if (message.fromUser) R.string.workspace_speaker_user
+                        else R.string.workspace_speaker_ai
+                    ),
+                    value = message.arg?.let { stringResource(message.textRes, it) }
+                        ?: stringResource(message.textRes)
+                )
+            }
         }
 
         OutlinedTextField(

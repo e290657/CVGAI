@@ -14,6 +14,7 @@ import androidx.compose.ui.unit.dp
 import com.cvgai.app.R
 import com.cvgai.app.core.a11y.ActionButton
 import com.cvgai.app.core.a11y.InfoRow
+import com.cvgai.app.core.a11y.LiveStatus
 import com.cvgai.app.core.a11y.MockBadge
 import com.cvgai.app.core.a11y.PageScaffold
 import com.cvgai.app.core.a11y.SectionHeader
@@ -80,10 +81,7 @@ fun DebateSetupScreen(
         }
 
         if (!state.canStartDebate()) {
-            Text(
-                text = stringResource(R.string.debate_hint_need_two),
-                modifier = Modifier.padding(vertical = 4.dp)
-            )
+            LiveStatus(text = stringResource(R.string.debate_hint_need_two))
         }
 
         ActionButton(

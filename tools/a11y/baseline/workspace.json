@@ -1,0 +1,399 @@
+{
+  "page": "workspace",
+  "serial": "127.0.0.1:16448",
+  "node_count": 49,
+  "nodes": [
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.view.View",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.FrameLayout",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.LinearLayout",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "android.widget.ScrollView",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[0,0][900,1600]",
+      "class": "androidx.compose.ui.platform.ComposeView",
+      "subtree": "返回 对话 以下消息均为测试数据，不是真实 AI 回答。 会话 评审：离线优先 今天 10:20 12 条消息 对比三个模型的回答 昨天 21:05 8 条消息 读屏焦点顺序讨论 11月30日 5 条消息 当前模型 示例模型甲 你 这个应用能完全离线用吗 AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。 你 那密钥就留在设备上。 AI 示例回答：密钥存于本机加密库，不发送到其它地方。 输入消息 发送 测试数据"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1041][872,1128]",
+      "class": "android.view.View",
+      "subtree": "AI 示例回答：密钥存于本机加密库，不发送到其它地方。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1156][872,1236]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1253][872,1319]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,17][108,83]",
+      "class": "android.widget.Button",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,271][872,365]",
+      "class": "android.view.View",
+      "subtree": "评审：离线优先 今天 10:20 12 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,382][872,476]",
+      "class": "android.view.View",
+      "subtree": "对比三个模型的回答 昨天 21:05 8 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,493][872,587]",
+      "class": "android.view.View",
+      "subtree": "读屏焦点顺序讨论 11月30日 5 条消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,604][872,698]",
+      "class": "android.view.View",
+      "subtree": "当前模型 示例模型甲"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,715][872,809]",
+      "class": "android.view.View",
+      "subtree": "你 这个应用能完全离线用吗"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,826][872,913]",
+      "class": "android.view.View",
+      "subtree": "AI 示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,930][872,1024]",
+      "class": "android.view.View",
+      "subtree": "你 那密钥就留在设备上。"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1163][850,1229]",
+      "class": "android.view.View",
+      "subtree": ""
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1145][872,1236]",
+      "class": "android.widget.EditText",
+      "subtree": "输入消息"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,1253][872,1319]",
+      "class": "android.view.View",
+      "subtree": "发送"
+    },
+    {
+      "text": "",
+      "content-desc": "",
+      "clickable": true,
+      "bounds": "[28,17][108,83]",
+      "class": "android.view.View",
+      "subtree": "返回"
+    },
+    {
+      "text": "11月30日",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,546][134,570]",
+      "class": "android.widget.TextView",
+      "subtree": "11月30日"
+    },
+    {
+      "text": "12 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[753,306][850,331]",
+      "class": "android.widget.TextView",
+      "subtree": "12 条消息"
+    },
+    {
+      "text": "5 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[766,528][850,553]",
+      "class": "android.widget.TextView",
+      "subtree": "5 条消息"
+    },
+    {
+      "text": "8 条消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[766,417][850,442]",
+      "class": "android.widget.TextView",
+      "subtree": "8 条消息"
+    },
+    {
+      "text": "AI",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1058][73,1087]",
+      "class": "android.widget.TextView",
+      "subtree": "AI"
+    },
+    {
+      "text": "AI",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,843][73,872]",
+      "class": "android.widget.TextView",
+      "subtree": "AI"
+    },
+    {
+      "text": "今天 10:20",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,324][144,348]",
+      "class": "android.widget.TextView",
+      "subtree": "今天 10:20"
+    },
+    {
+      "text": "以下消息均为测试数据，不是真实 AI 回答。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,166][416,190]",
+      "class": "android.widget.TextView",
+      "subtree": "以下消息均为测试数据，不是真实 AI 回答。"
+    },
+    {
+      "text": "会话",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,218][872,254]",
+      "class": "android.widget.TextView",
+      "subtree": "会话"
+    },
+    {
+      "text": "你",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,732][74,768]",
+      "class": "android.widget.TextView",
+      "subtree": "你"
+    },
+    {
+      "text": "你",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,947][74,983]",
+      "class": "android.widget.TextView",
+      "subtree": "你"
+    },
+    {
+      "text": "发送",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[428,1274][472,1299]",
+      "class": "android.widget.TextView",
+      "subtree": "发送"
+    },
+    {
+      "text": "对比三个模型的回答",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,399][266,435]",
+      "class": "android.widget.TextView",
+      "subtree": "对比三个模型的回答"
+    },
+    {
+      "text": "对话",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,100][872,149]",
+      "class": "android.widget.TextView",
+      "subtree": "对话"
+    },
+    {
+      "text": "当前模型",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,621][146,657]",
+      "class": "android.widget.TextView",
+      "subtree": "当前模型"
+    },
+    {
+      "text": "昨天 21:05",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,435][144,459]",
+      "class": "android.widget.TextView",
+      "subtree": "昨天 21:05"
+    },
+    {
+      "text": "测试数据",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[28,1336][108,1360]",
+      "class": "android.widget.TextView",
+      "subtree": "测试数据"
+    },
+    {
+      "text": "示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,872][630,896]",
+      "class": "android.widget.TextView",
+      "subtree": "示例回答：存储和设置可以本地，模型调用仍需网络或本地模型。"
+    },
+    {
+      "text": "示例回答：密钥存于本机加密库，不发送到其它地方。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1087][530,1111]",
+      "class": "android.widget.TextView",
+      "subtree": "示例回答：密钥存于本机加密库，不发送到其它地方。"
+    },
+    {
+      "text": "示例模型甲",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,657][150,681]",
+      "class": "android.widget.TextView",
+      "subtree": "示例模型甲"
+    },
+    {
+      "text": "评审：离线优先",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,288][218,324]",
+      "class": "android.widget.TextView",
+      "subtree": "评审：离线优先"
+    },
+    {
+      "text": "读屏焦点顺序讨论",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,510][242,546]",
+      "class": "android.widget.TextView",
+      "subtree": "读屏焦点顺序讨论"
+    },
+    {
+      "text": "输入消息",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,1178][142,1214]",
+      "class": "android.widget.TextView",
+      "subtree": "输入消息"
+    },
+    {
+      "text": "返回",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[46,35][90,66]",
+      "class": "android.widget.TextView",
+      "subtree": "返回"
+    },
+    {
+      "text": "这个应用能完全离线用吗",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,768][270,792]",
+      "class": "android.widget.TextView",
+      "subtree": "这个应用能完全离线用吗"
+    },
+    {
+      "text": "那密钥就留在设备上。",
+      "content-desc": "",
+      "clickable": false,
+      "bounds": "[50,983][250,1007]",
+      "class": "android.widget.TextView",
+      "subtree": "那密钥就留在设备上。"
+    }
+  ]
+}

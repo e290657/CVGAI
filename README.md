@@ -32,6 +32,7 @@
 
 ## 当前状态
 
-- 阶段：**M0 环境搭建与项目准备**（2026-12-02 开工）。
-- 已完成：目录与规范文档、工具索引、最小 Compose 工程与 APK 构建（结果见 `05_工具索引\03_环境报告.md`）。
-- 未完成：Android Studio 安装、MuMu 实例 + TalkBack 实测、M1 前端架构。
+- 阶段：**M0 环境搭建与项目准备完成**（2026-12-02）。
+- 已完成：目录与规范文档体系、工具索引、最小 Compose 工程、APK 构建成功、装机启动、热编译链、MuMu vm2(root+TalkBack)、Android Studio 安装、Git 首次提交(tag `m0-env-ready`)。
+- 未完成：Studio 首次欢迎向导（需人工过一遍）、Accessibility Scanner、TalkBack 逐条听测、M1 前端架构。
+- 实测数据一律见 `05_工具索引\03_环境报告.md`；下一步见 `03_开发计划\03_当前任务清单.md`。
